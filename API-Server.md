@@ -1,4 +1,31 @@
 # API-Server
 
-## Database
-We decided to use Apache Cassandra as our Database Management System. Cassandra has several advantages according to our use case. Because we mainly have analytical database requests, we prefer a column oriented DBMS. All data we receive and pass to the chainboard are formatted as JSON-objects, so a NoSQL based DBMS suits well for our purpose. Cassandra is the most popular column oriented NoSQL database management system. Furthermore Cassandra covers Partition tolerance and Availability in the CAP-Theorem. Consistency is not covered, but because we decide how our datasources are formatted and designed this should not be a big problem.
+## Aggregate data
+
+### Public chain data
+
+To gather public chain data, the API-Server accesses the provided API of serveral websites, that offer free statistics of the most important and relevant block chains.
+
+### Private chain data
+
+To gather information about our private block chain, the API-Server provides an interface for all docker nodes, that are involved in the current block chain setting. The nodes can push their information on the server and the server selects and stores relevant data.
+
+## Make data accessable
+
+Our API-Server provides an interface via a http-express server. It responds on data requests with a JSON-string.
+
+## Store gathered information
+
+### Database Management System
+
+Our storage technology has to handle serveral different analytical tasks and a huge amount of new data, that has to be aggregated simultaniusly. So we thought about choosing a column based database management system to minimize the time for analytical requests. Another big point is the format of the data we are gathering. We chose JSON-objects as our main data format for all data transfers. By choosing a NoSQL DBMS we could easily adapt our database layout to our JSON-objects. But a SQL database should work as well. We did not chose a system yet, but we are focusing our research on column based NoSQL DBMS's.
+
+### Filter the amount of incoming data (Idea 1)
+
+To prevent the situation of an overload of incoming data that has to be processed by the DBMS, we could simply place a buffer between the DBMS and the nodes (information source). The buffer could work like a cache and has only one entry for each node. After a time limit the buffer generates a timestamp and flushes the whole block including the timestamp into the DBMS. But it could be a problem if a node sends his data multiple times to the buffer during the time limit if we have only one entry for each node. If we would drop all other incoming datasets it could tamper the statistics. To keep things simple and mostly correct in this situation, we can simply average the stored value in the buffer and the new updated set. 
+
+### Filter the amount of incoming data (Idea 2)
+
+The second idea is based on the first idea but extends it by allowing asynchronus updates for the buffer. The idea is to provide multiple instances (according to the number of nodes) of our buffers and one router. The buffer instances are only responsible for a small amount of nodes.
+
+
