@@ -20,6 +20,8 @@ Our API-Server provides an interface via a http-express server. It responds to d
 
 ## Store gathered information
 
+Storing the data we receive allows us to provide further statistics and detect fluctuations and anomalies over a long time analysis.
+
 ### Database Management System
 
 Our storage technology has to handle serveral different analytical tasks and a huge amount of new data that has to be collected simultaneously. So we thought about choosing a column based database management system to minimize the time for analytical requests. Another major reason is the format of the data we are gathering. We chose JSON-objects as our main data format for all data transfers - the information retrieved by the docker nodes is pushed into the server as JSON-objects. By choosing a NoSQL DBMS we could easily adapt our database layout to these, so there is little to no need parsing the nodes' information. But a SQL database should work as well. We did not chose a system yet, but we are focusing our research on column based NoSQL DBMS's.
