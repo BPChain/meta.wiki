@@ -4,9 +4,11 @@ The API-Server is responsible for collecting data from public and private chains
 
 ## Collect data
 
+Our server collects data that is relevant for our statistics by requesting it from online providers and from the private block chain we set up.  
+
 ### Public chain data
 
-To gather public chain data, the API-Server accesses the provided API of serveral websites, that offer free statistics of the most important and relevant block chains.
+To gather public chain data, the API-Server accesses the provided API of serveral websites, that offer free statistics of the most important and relevant block chains. We minimize the traffic to those websites by caching their results. This will not influence the result, because the values do not change often.
 
 ### Private chain data
 
