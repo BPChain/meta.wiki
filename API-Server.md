@@ -1,6 +1,8 @@
 # API-Server
 
-## Aggregate data
+The API-Server is responsible for collecting data from public and private chains, generating statistics from the data and distributing the data to the clients.
+
+## Collect data
 
 ### Public chain data
 
@@ -18,7 +20,7 @@ Our API-Server provides an interface via a http-express server. It responds on d
 
 ### Database Management System
 
-Our storage technology has to handle serveral different analytical tasks and a huge amount of new data that has to be aggregated simultaniusly. So we thought about choosing a column based database management system to minimize the time for analytical requests. Another big point is the format of the data we are gathering. We chose JSON-objects as our main data format for all data transfers. By choosing a NoSQL DBMS we could easily adapt our database layout to our JSON-objects. But a SQL database should work as well. We did not chose a system yet, but we are focusing our research on column based NoSQL DBMS's.
+Our storage technology has to handle serveral different analytical tasks and a huge amount of new data that has to be collected simultaniusly. So we thought about choosing a column based database management system to minimize the time for analytical requests. Another big point is the format of the data we are gathering. We chose JSON-objects as our main data format for all data transfers. By choosing a NoSQL DBMS we could easily adapt our database layout to our JSON-objects. But a SQL database should work as well. We did not chose a system yet, but we are focusing our research on column based NoSQL DBMS's.
 
 ### Filter the amount of incoming data (Idea 1)
 
