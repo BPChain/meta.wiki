@@ -34,4 +34,6 @@ To prevent the situation of an overload of incoming data that has to be processe
 
 The second idea is based on the first idea but extends it by allowing asynchronus updates for the buffer. The idea is to provide multiple instances (according to the number of nodes) of our buffers and one router. The buffer instances are only responsible for a small amount of nodes. The router routs incoming data according to the id of the node to the appropriate buffer. After the time limit, the buffer instances can be merged and the data can flush into the database. This approach could tackle the bottleneck issue of the first approach. By dividing the incoming data into smaller groups that can be proccessed asynchronous, the overall speed will increase.
 
+### Filter the amount of incoming data (Idea 3)
 
+Another approach to store the data correctly with good performance is to provide two seperate database tables. The whole traffic will be stored in one of the tables for a certain amount of time. After the time is up, the traffic will be redirected into the second table and the first table can be aggregated and the prepared data will be stored in the main table. Then we drop the first table and create a new one to which the traffic can be redirected after the time is up.
