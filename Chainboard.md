@@ -6,11 +6,9 @@
 
 ## Semantic UI --> Angular Material --> Materialize UI
 
-Semantic advantages:
+Semantic UI:
 * well documented
 * simple to learn
-
-Semantic disadvantages:
 * difficult to install
 * limited possibilities
 
