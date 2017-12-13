@@ -11,15 +11,15 @@ You will always receive a list of objects with the format (example):
 ```javascript
 [
   {
-    "_id":"5a3137b183ad4b001eca0f4d",
-    "avgBlocktime":15.0965,
-    "avgHashrate":19563481,
-    "numberOfMiners":57116,
-    "numberOfWorkers":159521,
-    "timeToNextEpoch":212317.176,
-    "timeStamp":1513174961089,
-    "chain":"ethereum",
-    "__v":0
+    "_id": "5a3137b183ad4b001eca0f4d",
+    "avgBlocktime": 15.0965,
+    "avgHashrate": 19563481,
+    "numberOfMiners": 57116,
+    "numberOfWorkers": 159521,
+    "timeToNextEpoch": 212317.176,
+    "timeStamp": 1513174961089,
+    "chain": "ethereum",
+    "__v": 0
   }
 ]
 ```
