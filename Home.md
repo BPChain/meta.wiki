@@ -6,4 +6,4 @@ First draft
 ![architecture](https://github.com/BPChain/meta/blob/master/pictures/architecture.PNG)
 
 Prototype implementation:
-![architecture](https://github.com/BPChain/meta/blob/master/pictures/architecture2.PNG)
+![architecture](https://github.com/BPChain/meta/blob/master/pictures/architecture2.png)
