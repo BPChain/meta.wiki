@@ -2,6 +2,71 @@
 
 The API-Server is responsible for collecting data from public and private chains, generating statistics from the data and distributing the data to the clients.
 
+## API
+
+### Access data
+
+You will always receive a list of objects with the format (example):
+
+```javascript
+[
+  {
+    "_id":"5a3137b183ad4b001eca0f4d",
+    "avgBlocktime":15.0965,
+    "avgHashrate":19563481,
+    "numberOfMiners":57116,
+    "numberOfWorkers":159521,
+    "timeToNextEpoch":212317.176,
+    "timeStamp":1513174961089,
+    "chain":"ethereum",
+    "__v":0
+  }
+]
+```
+
+#### Public chain data
+
+```url
+http://localhost:2020/api/ethereum/publicStat
+```
+or to access the last n items:
+
+```url
+http://localhost:2020/api/ethereum/publicStat?numberOfItems=n
+```
+
+#### Private chain data
+
+```url
+http://localhost:2020/api/ethereum/privateStat
+```
+or to access the last n items:
+
+```url
+http://localhost:2020/api/ethereum/privateStat?numberOfItems=n
+```
+
+### Send data
+
+Create a connection to
+
+```url
+ws://localhost:3030/
+```
+
+and send the data as JSON-Strings with the following format (example):
+
+```javascript
+{
+  “hostId”: “1B3F0I7ANF”,
+  “isMining”: 1,
+  “gasPrice”: 18000000,
+  “hashrate”: 42,
+  “avgBlocktime”: 20,
+  “avgDifficulty”: 78
+}
+```
+
 ## Docker architecture
 
 We want to run the API-server operating system independent. To achieve this we decided on a docker based architecture. The API-server and the DMBS run in separate docker containers connected via a docker network.
