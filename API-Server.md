@@ -33,9 +33,9 @@ Our storage technology has to handle serveral different analytical tasks and a h
 #### Security
 
 To secure the database we enabled authentication. So every time a client wants to connect to the database he has to authenticate himself with a username and a password against the admin database running on MongoDB. The database has three users:
--root
--admin
--chainboarddbuser
+- root
+- admin
+- chainboarddbuser
 The root user will be created within the entrypoint script for the MongoDB-Docker using environment variables provided by the .env file. Admin and chainboarddbuser will be created by the createDbUser script. Chainboarddbuser will only have read and write rights for the chainboarddb database. The script uses the same environment variables to authenticate as root. After the creation of the users we can start the API-server. The API-server gathers the login credentials from the .env file and authenticates itself as chainboarddbuser. After the procedure we delete the .env file and the database is secured.
 
 ### Filter the amount of incoming data
