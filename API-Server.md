@@ -34,7 +34,9 @@ To access the last n items:
 ```url
 http://localhost:2020/api/:accessibility/:chainName?numberOfItems=n
 ```
-Or to access items in a specific timeframe x-y (the time has to be formatted as UTC standard e.g.: 2017-12-19T11:00:06.000Z):
+Or to access items in a specific timeframe x-y 
+
+(the time has to be formatted as UTC standard e.g.: 2017-12-19T11:00:06.000Z):
 ```url
 http://localhost:2020/api/:accessibility/:chainName?startTime=x&endTime=y
 ```
