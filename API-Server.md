@@ -53,7 +53,7 @@ and send the data as JSON-Strings with the following format (example):
 
 ```javascript
 {
-  “hostId”: “1B3F0I7ANF”,
+  “hostId”: “5a3137b183ad4b001eca0f4d”,
   “isMining”: 1,
   “gasPrice”: 18000000,
   “hashrate”: 42,
