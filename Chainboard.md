@@ -2,9 +2,8 @@
 
 ## React --> Angular
 
-## D3.js
 
-## Semantic UI --> Angular Material --> Materialize UI
+## Semantic UI --> Materialize --> Angular Material
 
 Semantic UI:
 * well documented
@@ -12,13 +11,18 @@ Semantic UI:
 * difficult to install
 * limited possibilities
 
-Angular Material
-* no examples or tutorials
-* not intuitive to use
-
 Materialize
 * easy to integrate
 * well documented
 
+Angular Material
+* well documented
+* easy to integrate
 
 
+
+## Styling
+
+Component styling with Angular Material: https://material.angular.io/components/categories
+Layout achieved with Angular Flex Layout: https://tburleson-layouts-demos.firebaseapp.com
+Charts drawn with ng2-charts: https://valor-software.com/ng2-charts/ that's based on Chart.js: http://www.chartjs.org/docs/latest/
