@@ -41,6 +41,15 @@ Or to access items in a specific timeframe x-y
 http://localhost:2020/api/:accessibility/:chainName?startTime=x&endTime=y
 ```
 
+Or to access a specific amount of items in a specific timeframe x-y 
+
+(the time has to be formatted as UTC standard e.g.: 2017-12-19T11:00:06.000Z):
+```url
+http://localhost:2020/api/:accessibility/:chainName?startTime=x&endTime=y&numberOfItems=z
+```
+
+The maximum number of items you can access is fixed to 10.000.
+
 ### Send data
 
 Create a connection to
