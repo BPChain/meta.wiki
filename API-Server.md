@@ -114,7 +114,10 @@ The root user will be created within the entrypoint script for the MongoDB-Docke
 
 Another approach to store the data correctly with good performance is to provide two seperate database tables. The whole traffic will be stored in one of the tables for a certain amount of time. After the time is up, the traffic will be redirected into the second table and the first table can be aggregated and the prepared data will be stored in the main table. Then we drop the first table and create a new one to which the traffic can be redirected after the time is up.
 
+### Provide the data to the Frontend
+
+The Frontend can use our API-calls to access the data. The number of items responding to the Frontend is limited to 10.000.
+
 ## Deployment on the BPT-Server
 
-To deploy our server on the BPT-Server we secured our database by enabling authentication.
-Work in progress...
+To deploy our server on the BPT-Server we secured our database by enabling authentication. The Server is now accessible via the BPT-Server.
