@@ -26,6 +26,8 @@ You will always receive a list of objects with the format (example):
 
 #### Access chain data
 
+The accessibility parameter has to be set to 'public' or 'private'.
+
 ```url
 http://localhost:2020/api/:accessibility/:chainName
 ```
