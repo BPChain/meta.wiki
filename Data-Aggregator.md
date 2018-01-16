@@ -15,7 +15,13 @@ Now that all nodes are in the same blockchain, they can start mining and sending
 
 ## Geth
 
-We use geth to communicate with the blockchain. 
-## Web3
+A CLI to interact with the blockchain client to create accounts, tranfer money, mine, deploy smart contracts ect.
+https://github.com/ethereum/go-ethereum/wiki/geth
+
+
+## Web3.py
+
+A python library to access the Geth console. So Web3 is just an interface between Python and Geth.
+https://web3py.readthedocs.io/en/stable/index.html
 
 ## FSOC
