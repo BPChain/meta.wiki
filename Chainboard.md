@@ -78,6 +78,24 @@ loadRequestedData(userInput: Array<any>) {
     this.privateCheck = userInput[0];
    }
 ```
+##### PublicStatisticsService and PrivateStatisticsService
+Both services use **`HttpClient`** to access REST Web Services. **`HttpClient`** service is included in HttpClientModule and can be used to initiate HTTP request and process responses within an application.
+To be able to use the HttpClient you need to import it in the application’s root module in file **`app.module.ts`**:
+
+```
+import {HttpClientModule} from '@angular/common/http';
+@NgModule({
+  declarations: [
+    AppComponent,
+   ],
+  imports: [
+    HttpClientModule,
+  ],
+  providers: [HttpClientModule, DatePipe],
+  bootstrap: [AppComponent],
+  schemas: [CUSTOM_ELEMENTS_SCHEMA],
+})
+```
 
 ### Assets
 If you want to use images in html code, put and save them in the **Assets** folder. Otherwise, Angular doesn't see images.
