@@ -7,12 +7,12 @@
 ```
 src
 └───app
-│   └───dashboard
-│   └───impressum
+│   └───dashboard #component
+│   └───impressum #component
 │   └───menu
-│       └───footer
-│       └───header
-│   └───not found
+│       └───footer #component
+│       └───header #component
+│   └───not found #component
 │   └───services
 │       │   date-builder.service
 │       │   private-statistics.service
@@ -20,7 +20,7 @@ src
 │       │   public-statistics.service
 │       │   PublicStatistics.ts
 │ 
-│   │   app.component
+│   │   app.component #component
 │   │   app.module.ts
 │   │   app-routing-module.ts
 │   
