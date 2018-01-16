@@ -13,6 +13,12 @@ Now that all nodes are in the same blockchain, they can start mining and sending
 
 ## Docker
 
+Docker makes it possible to create VMs which run OS independently. To create a docker image a Dockerfile is required which you can find in the Node folder. Mostly here are only setup commands as installing dependencies, but you can also see this line: ``FROM ethereum/client-go``
+
+This line imports an existing docker image with all its dependencies. This image installs Geth automatically for us, which is very useful for the blockchain. 
+
+You will also find a docker-compose file. Docker-compose is used when you want to use the same image multiple times, which is the case for us as we want to simulate multiple eth_nodes.
+
 ## Geth
 
 A CLI to interact with the blockchain client to create accounts, tranfer money, mine, deploy smart contracts ect.
