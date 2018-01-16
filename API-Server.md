@@ -52,6 +52,22 @@ http://localhost:2020/api/:accessibility/:chainName?startTime=x&endTime=y&number
 
 The maximum number of items you can access is fixed to 10.000.
 
+#### Access logs
+
+To print out the logs of the server you can simply access them via this link:
+
+```url
+http://localhost:2020/log?startTime=v&endTime=w&numberOfItems=x&logLevel=y
+```
+
+The time has to be formatted as UTC standard. Currently the standard number of log entries that will be returned is set to 1000. You can increase this number with the numberOfItems parameter. The logLevel parameter can be set to:
+- trace
+- debug
+- info
+- warn
+- error
+- fatal
+
 ### Send data
 
 Create a connection to
