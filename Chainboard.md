@@ -49,6 +49,18 @@ src
 
 Every `#component`-Folder is structured in four files a `.css` for styling, `.html` for html template, `.spec.ts` for tests, `.ts` for typescript logic.
 
+### Services
+If you need to have a functionality that could be reused among various modules, you can create a service.
+To use service you should perform two actions:
+1. Create injectable decorator in your service to allow the functionality of this class to be injected and used in any Angular JS module. For example, in **`date-builder.service.ts`** we have 
+> @Injectable()
+> export class DateBuilderService {}
+2. In your Component module in which you want to use the service, you need to define it as a provider in the @Component decorator. For example, we use **`DateBuilderService`** in **`form.component.ts`** :
+> @Component({
+>   providers: [DateBuilderService]
+> })
+
+
 ### Assets
 If you want to use images in html code, put and save them in the **Assets** folder. Otherwise, Angular doesn't see images.
 
