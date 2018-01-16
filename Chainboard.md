@@ -7,7 +7,18 @@
 ```
 src
 └───app
-│   └───dashboard #component
+│   └───dashboard
+│       └───charts
+│           └───barchart #component
+│           └───linechart #component
+│           └───private-charts #component
+│           └───public-charts #component
+│       └───form #component
+│       └───metric #component
+│       └───welcome #component
+│       │   dashboard.component #component
+│       │   dashboard.module.ts 
+│ 
 │   └───impressum #component
 │   └───menu
 │       └───footer #component
