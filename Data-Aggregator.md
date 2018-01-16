@@ -19,6 +19,13 @@ This line imports an existing docker image with all its dependencies. This image
 
 You will also find a docker-compose file. Docker-compose is used when you want to use the same image multiple times, which is the case for us as we want to simulate multiple eth_nodes.
 
+Important attributes are volumes, entrypoint and network.
+- Volumes mount folders from the host system to the docker image, so files can be transferred easily, i.e ``      /home/jonas.cremerius/logging:/logging:rw `` mounts the folder ``/home/jonas.cremerius/logging`` on the host system to the folder ``/logging`` in the docker image. :rw describes the permissions, in this case read and write.
+
+- Entrypoint defines which script should be run first when the setup is finished. In our case ``entrypoint: /root/files/start_eth_node.sh`` says that the script start_eth_node.sh should be executed after startup.
+
+- Network Creates a network where all docker images are connected with each other. This is very useful as we want all eth_nodes to be in the same network.
+
 ## Geth
 
 A CLI to interact with the blockchain client to create accounts, tranfer money, mine, deploy smart contracts ect.
