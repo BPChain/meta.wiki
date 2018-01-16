@@ -52,7 +52,7 @@ Every `#component`-Folder is structured in four files a `.css` for styling, `.ht
 ### Services
 If you need to have a functionality that could be reused among various modules, you can create a service.
 To use service you should perform two actions:
-1. Create injectable decorator in your service to allow the functionality of this class to be injected and used in any Angular JS module. For example, in **`date-builder.service.ts`** we have 
+1. Create injectable decorator in your service to allow the functionality of this class to be injected and used in any Angular module. For example, in **`date-builder.service.ts`** we have 
 ``` 
 @Injectable()
 export class DateBuilderService {}
@@ -79,7 +79,7 @@ loadRequestedData(userInput: Array<any>) {
    }
 ```
 ##### PublicStatisticsService and PrivateStatisticsService
-Both services use **`HttpClient`** to access REST Web Services. **`HttpClient`** service is included in HttpClientModule and can be used to initiate HTTP request and process responses within an application.
+Both services use **`HttpClient`** to access the backend. **`HttpClient`** service is included in HttpClientModule and can be used to initiate HTTP request and process responses within an application.
 To be able to use the HttpClient you need to import it in the application’s root module in file **`app.module.ts`**:
 
 ```
