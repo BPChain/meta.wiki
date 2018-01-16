@@ -17,3 +17,5 @@ Now that all nodes are in the same blockchain, they can start mining and sending
 
 We use geth to communicate with the blockchain. 
 ## Web3
+
+## FSOC
