@@ -49,6 +49,35 @@ src
 
 Every `#component`-Folder is structured in four files a `.css` for styling, `.html` for html template, `.spec.ts` for tests, `.ts` for typescript logic.
 
+### How to build linecharts with given data for concrete time range
+Here you find short explanation how to create a linechart with the private chain data. 
+1. First create an **Input** for **`private-charts.component.ts`** , so that this component has an access to data
+```
+ @Input() privateData?: any; 
+```
+2. Prepare html file to show your data (**`private-charts.component.html`**). To build a linechart for private stats use the name of component as hashtag and send the data to it.
+```
+<app-linechart [labels]="['avgBlocktime']" [statistics]="privateData"></app-linechart>
+```
+3. As private-charts are shown on the **`dashboard.component`**, you should also adjust it. In the html file you prove if user chose some time range and depending on it you decide whether to build linechart or not.
+```
+ <div *ngIf="timeBasedPrivateStatistics">
+ +    <app-private-charts [currentPrivateData]="currentPrivateStatistics" [privateData]="timeBasedPrivateStatistics"></app-private-charts>
+ +  </div>
+```
+4. Load the data in **`dashboard.component.ts`**
+```
+loadTimeBasedPrivateData(start:Date, end:Date) {
+ +      let query = 'startTime=' + start.toISOString() + '&endTime=' + end.toISOString();
+ +      this.privateStatisticsService.query(query)
+ +      .subscribe(
+ +        response => {
+ +          this.timeBasedPrivateStatistics = response;
+ +        }
+ +      )
+    }
+```
+
 ### Services
 If you need to have a functionality that could be reused among various modules, you can create a service.
 To use service you should perform two actions:
