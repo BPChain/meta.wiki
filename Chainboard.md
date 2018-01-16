@@ -53,26 +53,31 @@ Every `#component`-Folder is structured in four files a `.css` for styling, `.ht
 If you need to have a functionality that could be reused among various modules, you can create a service.
 To use service you should perform two actions:
 1. Create injectable decorator in your service to allow the functionality of this class to be injected and used in any Angular JS module. For example, in **`date-builder.service.ts`** we have 
-` @Injectable()`
- `export class DateBuilderService {}`
+``` 
+@Injectable()
+export class DateBuilderService {}
+```
 2. In your Component module in which you want to use the service, you need to define it as a provider in the @Component decorator. For example, we use **`DateBuilderService`** in **`form.component.ts`** :
-> @Component({
->   providers: [DateBuilderService]
-> })
-
+```
+@Component({
+providers: [DateBuilderService]
+})
+````
 ##### DateBuilderService
 This service is responsible for date/time convertation of user input(days, hours, minutes) to the right format for http query. It sets hours and minutes to the date according to user input. 
 This service is used then in **`form.component`** to convert user input there. As data have been converted, it is sent further to the **`dashboard.component`** . To allow this, we defined in **`form.component`**
-> @Output() showData: EventEmitter<any> = new EventEmitter();
-
-> emitEvent() {
+```
+@Output() showData: EventEmitter<any> = new EventEmitter();
+emitEvent() {
     this.showData.emit([this.privateChecked, this.publicChecked, this.startDate,this.endDate]);
   }
-
+```
 **`Dashboard.component`** receives data and uses it to build charts:
-> loadRequestedData(userInput: Array<any>) {
+```
+loadRequestedData(userInput: Array<any>) {
     this.privateCheck = userInput[0];
    }
+```
 
 ### Assets
 If you want to use images in html code, put and save them in the **Assets** folder. Otherwise, Angular doesn't see images.
