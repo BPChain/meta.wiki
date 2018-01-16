@@ -2,7 +2,35 @@
 
 ## React --> Angular
 
+## Structure
 
+```
+src
+└───app
+│   └───dashboard
+│   └───impressum
+│   └───menu
+│       └───footer
+│       └───header
+│   └───not found
+│   └───services
+│       │   date-builder.service
+│       │   private-statistics.service
+│       │   PrivateStatistics.ts
+│       │   public-statistics.service
+│       │   PublicStatistics.ts
+│ 
+│   │   app.component
+│   │   app.module.ts
+│   │   app-routing-module.ts
+│   
+└───assets
+    │   images
+│   
+└───environments
+│   │   environment.prod.ts
+│   │   environment.ts
+```
 ## Semantic UI --> Materialize --> Angular Material
 
 Semantic UI:
