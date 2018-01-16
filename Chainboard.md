@@ -86,9 +86,9 @@ Angular Material
 * well documented
 * easy to integrate
 
+***
 
-
-## Styling
+## Links
 
 * Component styling with Angular Material: https://material.angular.io/components/categories
 * Layout achieved with Angular Flex Layout: https://tburleson-layouts-demos.firebaseapp.com
