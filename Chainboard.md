@@ -44,6 +44,12 @@ src
 ```
 
 Every `#component`-Folder is structured in four files a `.css` for styling, `.html` for html template, `.spec.ts` for tests, `.ts` for typescript logic.
+
+### Assets
+If you want to use images in html code, put and save them in the **Assets** folder. Otherwise, Angular doesn't see images.
+
+***
+
 ## Semantic UI --> Materialize --> Angular Material
 
 Semantic UI:
