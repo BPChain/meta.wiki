@@ -121,3 +121,7 @@ The Frontend can use our API-calls to access the data. The number of items respo
 ## Deployment on the BPT-Server
 
 To deploy our server on the BPT-Server we secured our database by enabling authentication. The Server is now accessible via the BPT-Server.
+
+## Testing
+
+Testing of the API Server is done via https://mochajs.org and https://istanbul.js.org/ is used to generate coverage statistics. The tests themselves don't have to be called explicitly, all methods in the test folder are executed recursively.
