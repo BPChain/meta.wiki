@@ -31,6 +31,8 @@ src
 │   │   environment.prod.ts
 │   │   environment.ts
 ```
+
+Every `#component`-Folder is structured in four files a `.css` for styling, `.html` for html template, `.spec.ts` for tests, `.ts` for typescript logic.
 ## Semantic UI --> Materialize --> Angular Material
 
 Semantic UI:
