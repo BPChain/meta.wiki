@@ -24,7 +24,7 @@ Important attributes are volumes, entrypoint and network.
 
 - Entrypoint defines which script should be run first when the setup is finished. In our case ``entrypoint: /root/files/start_eth_node.sh`` says that the script start_eth_node.sh should be executed after startup.
 
-- Network Creates a network where all docker images are connected with each other. This is very useful as we want all eth_nodes to be in the same network.
+- Network creates a network where all docker images are connected with each other. This is very useful as we want all eth_nodes to be in the same network.
 
 ## Geth
 
