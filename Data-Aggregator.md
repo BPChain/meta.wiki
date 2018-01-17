@@ -2,18 +2,18 @@
 
 ## How it works
 
-For the simulation of a private blockchain we use docker containers. Each node is a single docker container. If you are not familiar with docker please read the docker section. 
+For the simulation of a private blockchain we use docker-containers. Each blockchain node is a single docker-container. If you are not familiar with docker please read the docker section. 
 
-Our docker images are separated into 2 groups. Group 1 consists of all Nodes which participate in the blockchain called eth_node. Group 2 consists of only one node called bootstrap. The bootstrap node is used for startup configuration only. We use it to connect all nodes of Group 1 into one blockchain. Therefore the bootstrap node is used as a reference point by all nodes of Group 1. This is implemented in the start_eth_node script, where each node connects to the bootstrap by executing the commands:  ``GETH_OPTS=${@/IPAddress/$BOOTSTRAP_IP}; geth $GETH_OPTS`` For further information about geth please go to the Geth section.
+We have two different types of docker-images, however, they are constructed from the same dockerfile. The first type is the eth_node image. From it we construct the containers which participate in the blockchain. The second image called bootstrap creates the bootstrap container which is used for initial configuration of the blockchain only. We use it to connect all eth_node containers into one blockchain. For this the bootstrap node is used as a reference point. This is implemented in the start_eth_node script, where each node connects to the bootstrap node by executing the commands:  ``GETH_OPTS=${@/IPAddress/$BOOTSTRAP_IP}; geth $GETH_OPTS`` For further information about geth please go to the Geth section.
 
-To participate in the same blockchain, all eth_nodes have the same genesis block, which can be found in the blockchain_files folder. The genesis block is the very first block in a blockchain containing all configurations as difficulty, gas limit ect. This block must be the same for all nodes in the blockchain. 
+To participate in the same blockchain, all eth_nodes have the same genesis block, which can be found in the blockchain_files folder. The genesis block is the very first block in a blockchain containing all configurations as difficulty, gas limit,  etc. This block must be the same for all nodes in the blockchain. 
 
-Now that all nodes are in the same blockchain, they can start mining and sending data to our API server. This is implemented in the node.py Python script. To access the blockchain information we use Web3. The connection to the server is established via websockets. 
+Now that all nodes are in the same blockchain, they can start mining and sending data to our API server. This is implemented in the node.py Python script. To access the blockchain information we use the Web3 library. The connection to the server is established via secure websockets. 
 
 
 ## Docker
 
-Docker makes it possible to create VMs which run OS independently. To create a docker image a Dockerfile is required which you can find in the Node folder. Mostly here are only setup commands as installing dependencies, but you can also see this line: ``FROM ethereum/client-go``
+Docker makes it possible to create lightweight VMs which run OS independently. To create a docker image a Dockerfile is required which you can find in the Node folder. Mostly here are only setup commands as installing dependencies, but you can also see this line: ``FROM ethereum/client-go``
 
 This line imports an existing docker image with all its dependencies. This image installs Geth automatically for us, which is very useful for the blockchain. 
 
@@ -26,9 +26,11 @@ Important attributes are volumes, entrypoint and network.
 
 - Network creates a network where all docker images are connected with each other. This is very useful as we want all eth_nodes to be in the same network.
 
+This container based architecture of the blockchain allows us to quickly and dynamically change the number of nodes in our blockchain. Additionally it is OS independent and can easily be scaled on powerful hardware such as the FSOC-Lab. 
+
 ## Geth
 
-A CLI to interact with the blockchain client to create accounts, tranfer money, mine, deploy smart contracts ect.
+A CLI to interact with the blockchain client to create accounts, tranfer ether (money), mine, deploy smart contracts, etc.
 https://github.com/ethereum/go-ethereum/wiki/geth
 
 
