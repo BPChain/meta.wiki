@@ -139,19 +139,33 @@ Angular-cli allows handling different environments. Everyone needs to manage at 
 
 ## Semantic UI --> Materialize --> Angular Material
 
-Semantic UI:
+### Semantic UI
+Pros:
 * well documented
 * simple to learn
+* almost no need to write your own css
+* many components with API
+
+Cons:
 * difficult to install
 * limited possibilities
+* no angular support
+* no material design support
 
-Materialize
+### Materialize
+Pros:
 * easy to integrate
 * well documented
 
-Angular Material
+### Angular Material
+Pros:
 * well documented
 * easy to integrate
+* pure Angular framework
+* full material design support
+
+Cons:
+* lack some useful web components
 
 ***
 
