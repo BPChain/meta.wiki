@@ -43,3 +43,12 @@ https://web3py.readthedocs.io/en/stable/index.html
 
 
 ## Deploying smart contracts
+
+
+First go to https://remix.ethereum.org and write your smart contract. When finished go to ``Details`` on the right hand side. Go to web3 deploy and copy the code. Insert the code with the variable values into the geth console. 
+
+Your contract will be mined now. To make the smart contract available to everyone the contracts abi and address needs to be shared. 
+
+To get this information just call ``{contract.name}.abi`` and ``{contract.name}.address``. To finally publish the contract call ``var {contract.name} = eth.contract(ABI).at(Address)``
+
+From now everyone can call ``var {contract.name} = eth.contract(ABI).at(Address)`` and gets a copy of the smart contract.
