@@ -6,7 +6,6 @@ Comparison TBD
 
 ***
 
-Current Look
 ![chainboard](https://github.com/BPChain/meta/blob/master/pictures/Chainboard.png)
 
 ## Structure
