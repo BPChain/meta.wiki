@@ -38,3 +38,6 @@ A python library to access the Geth console. So Web3 is just an interface betwee
 https://web3py.readthedocs.io/en/stable/index.html
 
 ## FSOC
+
+
+## Deploying smart contracts
