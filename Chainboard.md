@@ -5,8 +5,10 @@
 Comparison TBD
 
 ***
+## Components' schema
 
 ![chainboard](https://github.com/BPChain/meta/blob/master/pictures/Chainboard.png)
+***
 
 ## Structure
 
@@ -163,9 +165,22 @@ Pros:
 * easy to integrate
 * pure Angular framework
 * full material design support
+* ultra-modern minimalism
+
 
 Cons:
 * lack some useful web components
+
+#### Principles
+**Material Design** is founded on three principles.
+##### Material Is the Metaphor
+Inspired by the study of paper and ink, the material lives in 3D space and is grounded in tactile reality. It gives the illusion of space by using realistic shadows. The paper material must abide by the laws of physics (i.e. two pieces of paper may not travel through each other, but may supercede the physical world (i.e. a paper may grow or shrink).
+##### Bold, Graphic, Intentional
+Deliberate color choices, edge-to-edge imagery, large-scale typography, and intentional white space create a bold and graphic interface that immerse the user in the experience. The Floating Action Button, or FAB, is a prime example of this principle. Have you noticed that little circle with the ‘plus’ symbol floating around in your Google Inbox app? Material Design makes it very apparent that this is an important button.
+##### Motion Provides Meaning
+Motion is meaningful and appropriate, serving to focus attention and maintain continuity. Feedback is subtle yet clear. Transitions are efﬁcient yet coherent. The main point here is to animate only when it has a purpose and not to overdo it.
+
+[(c)](https://www.toptal.com/angular-js/ultra-modern-web-apps-angular-material)
 
 ***
 
