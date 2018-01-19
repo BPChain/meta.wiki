@@ -4,8 +4,9 @@
 
 | Angular        | React           | 
 | -------------  |-------------    | 
-| TypeScript-based Javascript MVW framework      | JavaScript library for building user interfaces | 
+| TypeScript-based Javascript framework      | JavaScript library for building user interfaces | 
 | Developed and maintained by Google      | Developed and maintained by Facebook      |  
+| Full-fledged MVC  | React library only has a View, but lacks Model and Controller components |
 
 ***
 ## Components' schema
