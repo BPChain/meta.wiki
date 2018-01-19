@@ -2,12 +2,13 @@
 
 ## React --> Angular
 
-| Angular        | React           | 
-| -------------  |-------------    | 
+| Angular        | React        | 
+| -------------  |------------- | 
 | TypeScript-based Javascript framework      | JavaScript library for building user interfaces | 
 | Developed and maintained by Google      | Developed and maintained by Facebook      |  
 | Full-fledged MVC  | React library only has a View, but lacks Model and Controller components |
 | Angular is a full framework and offers a lot of things bundled together with long-time support | React is more flexible using more independent, unsettled, fast-moving libraries — you need to take care of the corresponding updates and migrations on your own | 
+| HTML | JSX |
 
 Based on info [here](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176)
 ***
