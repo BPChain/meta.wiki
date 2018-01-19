@@ -9,6 +9,8 @@
 | Full-fledged MVC  | React library only has a View, but lacks Model and Controller components |
 | Angular is a full framework and offers a lot of things bundled together with long-time support | React is more flexible using more independent, unsettled, fast-moving libraries — you need to take care of the corresponding updates and migrations on your own | 
 | HTML | JSX |
+| Developer from another company will quickly familiarize themselves with all the requisite conventions | React projects are each different in terms of architectural decisions, and developers need to get familiar with the particular project setup |
+| Good if you have developers with an object-oriented background or who don’t like Javascript | Hard Javascript |
 
 Based on info [here](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176)
 ***
