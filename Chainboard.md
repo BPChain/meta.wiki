@@ -2,7 +2,10 @@
 
 ## React --> Angular
 
-Comparison TBD
+| Angular        | React           | 
+| -------------  |-------------    | 
+| TypeScript-based Javascript MVW framework      | JavaScript library for building user interfaces | 
+| Developed and maintained by Google      | Developed and maintained by Facebook      |  
 
 ***
 ## Components' schema
