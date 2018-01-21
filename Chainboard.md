@@ -11,6 +11,8 @@
 | HTML | JSX |
 | Developer from another company will quickly familiarize themselves with all the requisite conventions | React projects are each different in terms of architectural decisions, and developers need to get familiar with the particular project setup |
 | Good if you have developers with an object-oriented background or who don’t like Javascript | Hard Javascript |
+| Angular is a framework rather than a library because it provides strong opinions as to how your application should be structured and also has more functionality out of the box | React is universally flexible |
+| Angular’s two-way-binding changes the model state when the UI element (e.g. a user input) is updated. Angular’s method is cleaner in the code and easier for the developer to implement | React only goes one way: it updates the model first and then it renders the UI element. React’s way results in a better data overview, because the data only flows in one direction (this makes debugging easier)|
 
 Based on info [here](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176)
 ***
