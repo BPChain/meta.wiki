@@ -72,13 +72,13 @@ The app has three different modules.
 * Dashboard module
 
 ##### App module
-The app module declares the header and footer components as well as the not-found and the impressum component. It imports all other modules and uses the app-routing-module to define routes to the specific components.
+The app module declares the header and footer components as well as the not-found and the impressum component. It imports all other modules and uses the `app-routing-module` to define routes to the specific components.
 
 ##### AppMaterial module
 The module imports all the [Angular Material Modules](https://material.angular.io/components/categories) used throughout the app as well as the [FlexLayout](https://tburleson-layouts-demos.firebaseapp.com) module. It is only responsible for styling the app. Make sure to include used Modules in the import and the export section of the module to make them available throughout the app.
 
 ##### Dashboard module
-The dashboard module contains the logic of the app. It imports the AppMaterial module for styling. It declares all of the charts components, and imports the used ChartsModule from [ng2 charts](https://valor-software.com/ng2-charts/). It also declares the Form (for which it imports Angulars Forms and ReactiveForms Modules), Metric, Welcome and Dashboard Component.
+The dashboard module contains the logic of the app. It imports the `AppMaterial` module for styling. It declares all of the charts components, and imports the used `ChartsModule` from [ng2 charts](https://valor-software.com/ng2-charts/). It also declares the Form (for which it imports Angulars Forms and ReactiveForms Modules), Metric, Welcome and Dashboard Component.
 
 ### Services
 If you need to have a functionality that could be reused among various modules, you can create a service.
