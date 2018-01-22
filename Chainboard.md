@@ -119,7 +119,7 @@ If you want to use images in html code, put and save them in the **Assets** fold
 Angular-cli allows handling different environments. Everyone needs to manage at least 2 environments, one development which uses localhost:4200 and other for production. `environment.ts` is default environment, when you don’t specify — env value that file variables are used. Properties specified here will be available for type hinting throughout the entire application. Here we specified connection to BPT server.
 `baseURL: 'https://bpt-lab.org/bp2017w1-bpchain/api'`
 
-### Example: How to build linecharts with given data for concrete time range
+## Example: How to build linecharts with given data for concrete time range
 Here you find short explanation how to create a linechart with the private chain data. 
 1. First create an **Input** for **`private-charts.component.ts`** , so that this component has an access to data
 ```
