@@ -4,8 +4,17 @@ MultiChain is a platform for the creation and deployment of private blockchains.
 ## Consensus
 
 ## Advantages
+* Scalability (you can create as many addresses and assets as you want)
+* High performance (can process 1000 transactions per second)
+* Easy API
+* Adjustable permissions for every type of action
+* No need for mining rewards -> no transaction fees
+* Multiple assets
 
 ## Disadvantages
+* No smart contracts
+* Low interoperability (can be connected only to bitcoin)
+* Not really decentralized
 
 ## Parameters
 
