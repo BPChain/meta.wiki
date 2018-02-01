@@ -2,7 +2,7 @@
 MultiChain is a platform for creation and deployment of private blockchains. MultiChain provides a direct interface with many blockchain parameters to facilitate permissioned networks. The major difference between MultiChain and other blockchaina is that there is no use of smart contracts which makes it basically to a distributed decentralized database. As you can regulate the rights of each node in the network, MultiChain fits good for use cases with administrative aspect, for example, transfer of assets. The blockchain stores a complete record of who owns how much of the asset and facilitate the transfer of it.
  
 ## Consensus
-* MultiChain is based on distributed consensus between identified block validators. This is similar to Practical Byzantine Fault Tolerance with one validator per block.
+* MultiChain is based on distributed consensus between identified block validators, which is similar to Practical Byzantine Fault Tolerance.
 * With management of user permissions MultiChain solves mining and openness problems. It ensures that the blockchain’s activity is only visible to chosen participants, as well as transactions are permitted and under control. Besides it enables secure mining without Proof-of-Work and its associated costs.  
 * MultiChain supports assets, which identifiers and quantities are encoded within each transaction output. It supports also currency usage. Every MultiChain node tracks and verifies the quantity of assets in transactions to be sure that outputs are exactly matched by the total in its inputs. 
 
