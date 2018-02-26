@@ -52,3 +52,25 @@ Your contract will be mined now. To make the smart contract available to everyon
 To get this information just call ``{contract.name}.abi`` and ``{contract.name}.address``. To finally publish the contract call ``var {contract.name} = eth.contract(ABI).at(Address)``
 
 From now everyone can call ``var {contract.name} = eth.contract(ABI).at(Address)`` and gets a copy of the smart contract.
+
+## Truffle
+To use truffle please pull from the truffle branch.
+
+Having run docker-compose you can access the nodes by typing the following command: ``docker exec -ti node_eth_node_1  /bin/bash``
+
+Open the path root/files/EVAPCoin --> This is our truffle project
+
+Please use only one node for deployment. This is the master node. Please use the master directory for the scripts only! Here you can just type in ``truffle migrate --network dev`` This will deploy the smart contract. 
+
+Please remember the output of this command as it prints the address of the contract, e.g. ``EVAPCoin: 0xdad5694b171735c42e69f1424868ec2e6a3a4450``
+
+Now the contract is deployed, so scripts can be started. On the master node you can use all scripts by typing truffle exec <script.name> --network dev
+
+There is one exception for sendTransaction, it requires parameters. The first one is the reciever address and the second one is the value to be transferred, e.g. ``truffle exec sendTransaction.js 
+"0xbe760ad03ea396f1f2fbc6664baacd913410345b" 10  --network dev``
+
+On the slave node it is a little bit different. We always have to give one additional parameter which is the contracts address which should be as above ``EVAPCoin: 0xdad5694b171735c42e69f1424868ec2e6a3a4450``, e.g. the sendTransaction.js looks a bit different: ``truffle exec sendTransaction.js 0xdad5694b171735c42e69f1424868ec2e6a3a4450
+"0xbe760ad03ea396f1f2fbc6664baacd913410345b" 10  --network dev``
+
+Please note that if you changed the smart contract, you have to update the abi in the attachToContract.js. You get the abi by running the getAbi.js on the master. Just paste it into the script.
+
