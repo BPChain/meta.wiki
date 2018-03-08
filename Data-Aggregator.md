@@ -74,3 +74,9 @@ On the slave node it is a little bit different. We always have to give one addit
 
 Please note that if you changed the smart contract, you have to update the abi in the attachToContract.js. You get the abi by running the getAbi.js on the master. Just paste it into the script.
 
+## Truffle execution
+
+Just use the command docker-compose up --build
+Then on each node execute the startSimulation script by typing node startSimulation.js [intervalInMs], e.g. node startSimulation.js 10000 --> Now this node will send a transaction each 10 seconds.
+That's it. The nodes won't start for a while when you just started the blockchain because the contract needs to be deployed. For that we need ether, so the node has to start mining. So be patient :)
+After 3 minutes, everything should be up and running
