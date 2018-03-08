@@ -77,6 +77,8 @@ Please note that if you changed the smart contract, you have to update the abi i
 ## Truffle execution
 
 Just use the command docker-compose up --build
-Then on each node execute the startSimulation script by typing node startSimulation.js [intervalInMs], e.g. node startSimulation.js 10000 --> Now this node will send a transaction each 10 seconds.
+Then on each node execute the startSimulation script by typing ``node startSimulation.js [intervalInMs]``, e.g. ``node startSimulation.js 10000`` --> Now this node will send a transaction each 10 seconds.
+
 That's it. The nodes won't start for a while when you just started the blockchain because the contract needs to be deployed. For that we need ether, so the node has to start mining. So be patient :)
+
 After 3 minutes, everything should be up and running
