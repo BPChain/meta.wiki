@@ -8,11 +8,17 @@ Parameters are values that can be measured simulating the blockchain.
 
 ### Blocktime
 
+The blocktime defines the time it takes to mine or confirm a block. This parameter can only be read.
+
 ### Hashrate
+
+The hashrate describes the number of hashes that can be calculated in a certain time span (1 sec).
 
 ### Fork length
 
 ### Difficulty
+
+The difficulty describes the difficulty to mine a block. It varies over time to keep the average blocktime constant. The difficulty can be set but only in the genesis block.
 
 ### Costs / Hash
 
