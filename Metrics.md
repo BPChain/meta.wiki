@@ -96,3 +96,6 @@ Transaction / min describes how many transactions can be stored within a minute 
 ### Multichain
 
 ### Transaction focused chains
+
+## Metrics framework
+![Metrics](https://github.com/BPChain/meta/blob/master/pictures/metrics.png)
