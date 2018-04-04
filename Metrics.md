@@ -10,6 +10,8 @@ Parameters are values that can be measured simulating the blockchain.
 
 The blocktime defines the time it takes to mine or confirm a block. This parameter can only be read.
 
+### Blocksize
+
 ### Hashrate
 
 The hashrate describes the number of hashes that can be calculated in a certain time span (1 sec).
@@ -32,14 +34,14 @@ The difficulty describes the difficulty to mine a block. It varies over time to 
 
 The metrics are values that combine parameters to be more comprehensible. 
 
-### Efficiency
+### Mining Time
 
 Depends on:
 - Blocktime
 
-Efficiency describes the average time a block needs to be confirmed / integrated into the Blockchain. To calculate the Efficiency we will average the Blocktimes over a certain time span. The Efficiency is directly proportional to the result.  
+Mining Time describes the average time a block needs to be confirmed / integrated into the Blockchain. To calculate the Mining Time we will average the Blocktimes over a certain time span. The Mining Time is directly proportional to the result.
 
-Efficiency ~ avgBlocktime
+Mining Time ~ avgBlocktime
 
 ### Stability
 
@@ -49,6 +51,16 @@ Depends on:
 Stability describes the fluctuations of the blocktime. A higher deviation between the blocktimes leads to a worse stability. The stability refers to the standard deviation of the blocktimes indirectly proportional.
 
 Stability ~ (1 / StandardDeviation( Blocktimes ))
+
+### Throughput
+
+Depends on:
+- Blocktime
+- Blocksize
+
+Throughput describes how many data can be processed by the blockchain within a certain time.
+
+Throughput = Blocksize / Blocktime
 
 ### Time to consensus
 
@@ -75,10 +87,11 @@ Security = SpecificOvertakeValue * Avg( Hashrate ) * (costs / hash) / time
 Depends on:
 - Hashrate
 - Costs / Hash
+- Number of Miners
 
 Energy consumption describes the power that is needed to run the blockchain for a specific time span.
 
-Avg( Hashrate ) * time * cost / hash
+(Avg( Hashrate ) * time * cost / hash) * NumberOfMiners
 
 ### Transactions / min
 
