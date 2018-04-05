@@ -12,6 +12,8 @@ The blocktime defines the time it takes to mine or confirm a block. This paramet
 
 ### Blocksize
 
+The blocksize describes the size of the block stored in the blockchain.
+
 ### Hashrate
 
 The hashrate describes the number of hashes that can be calculated in a certain time span (1 sec).
@@ -20,7 +22,9 @@ The hashrate describes the number of hashes that can be calculated in a certain 
 
 The difficulty describes the difficulty to mine a block. It varies over time to keep the average blocktime constant. The difficulty can be set but only in the genesis block.
 
-### Transactions / Minute
+### Transactions / Block
+
+The number of transactions that can be stored in one block.
 
 ### Chain specific overtake factor
 
@@ -84,17 +88,19 @@ Security describes the difficulty to overtake the blockchain. It depends on the 
 
 Security = SpecificOvertakeValue * Avg( Hashrate ) * (costs / hash) / time
 
-### (Energy consumption)
+### Energy consumption
 Depends on:
 - Hashrate
-- Costs / Hash
 - Number of Miners
+- Cost per Hash = 0,098 nanoJoule/Hash
 
 Energy consumption describes the power that is needed to run the blockchain for a specific time span.
 
-(Avg( Hashrate ) * time * cost / hash) * NumberOfMiners
+EnergyConsumption = (Avg( Hashrate ) * NumberOfMiners) * cost/hash
 
-Wh?
+Joule
+
+Source: http://bitcoinbro.com/resources/bitcoin-mining-and-power-consumption.pdf
 
 ### Latency
 
