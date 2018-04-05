@@ -55,24 +55,13 @@ Stability ~ (1 / StandardDeviation( Blocktimes ))
 ### Throughput
 
 Depends on:
-- Blocktime
-- Blocksize
+- Transactions/Block
 
 Throughput describes how many data can be processed by the blockchain within a certain time.
 
-Throughput = Blocksize / Blocktime
+Throughput = (Transactions/Block) / timespan
 
-### Time to consensus
-
-Depends on:
-- Fork length
-- Blocktime
-
-Time to consensus describes the time it needs until everyone knows about a new information stored in the blockchain. To calculate the time to consensus we multiply the average fork length with the average blocktime, because if the blocktime increases, the time to validate your transaction in the block increases. Consensus is only possible if a block is valid. To ensure this we add the fork length dependency. If the fork length increases, the number of blocks that have to be confirmed increases.
-
-TimeToConsensus = Avg( ForkLength ) * Avg( Blocktime )
-
-### Security
+### (Security)
 
 Depends on:
 - Hashrate
@@ -93,14 +82,13 @@ Energy consumption describes the power that is needed to run the blockchain for 
 
 (Avg( Hashrate ) * time * cost / hash) * NumberOfMiners
 
-### Transactions / min
+### Latency
 
 Depends on:
-- Blocktime
-- Price / Transaction
-- Reward / Confirmation
+- Deployment time
+- Completion Time
 
-Transaction / min describes how many transactions can be stored within a minute according to the available currency, price and time to store.
+Latency = Avg(CompletionTime - DeploymentTime)
 
 ## Comparison of different blockchain technologies
 
@@ -112,3 +100,24 @@ Transaction / min describes how many transactions can be stored within a minute 
 
 ## Metrics framework
 ![Metrics](https://github.com/BPChain/meta/blob/master/pictures/metrics.png)
+
+## Other Ideas
+
+### Time to consensus
+
+Depends on:
+- Fork length
+- Blocktime
+
+Time to consensus describes the time it needs until everyone knows about a new information stored in the blockchain. To calculate the time to consensus we multiply the average fork length with the average blocktime, because if the blocktime increases, the time to validate your transaction in the block increases. Consensus is only possible if a block is valid. To ensure this we add the fork length dependency. If the fork length increases, the number of blocks that have to be confirmed increases.
+
+TimeToConsensus = Avg( ForkLength ) * Avg( Blocktime )
+
+### Transactions / min
+
+Depends on:
+- Blocktime
+- Price / Transaction
+- Reward / Confirmation
+
+Transaction / min describes how many transactions can be stored within a minute according to the available currency, price and time to store.
