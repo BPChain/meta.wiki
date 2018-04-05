@@ -16,17 +16,11 @@ The blocktime defines the time it takes to mine or confirm a block. This paramet
 
 The hashrate describes the number of hashes that can be calculated in a certain time span (1 sec).
 
-### Fork length
-
 ### Difficulty
 
 The difficulty describes the difficulty to mine a block. It varies over time to keep the average blocktime constant. The difficulty can be set but only in the genesis block.
 
-### Costs / Hash
-
-### Price / Transaction
-
-### Reward / Confirmation
+### Transactions / Minute
 
 ### Chain specific overtake factor
 
@@ -43,6 +37,8 @@ Mining Time describes the average time a block needs to be confirmed / integrate
 
 Mining Time ~ avgBlocktime
 
+Seconds
+
 ### Stability
 
 Depends on:
@@ -52,6 +48,8 @@ Stability describes the fluctuations of the blocktime. A higher deviation betwee
 
 Stability ~ (1 / StandardDeviation( Blocktimes ))
 
+Seconds
+
 ### Throughput
 
 Depends on:
@@ -60,6 +58,20 @@ Depends on:
 Throughput describes how many data can be processed by the blockchain within a certain time.
 
 Throughput = (Transactions/Block) / timespan
+
+1 / Second
+
+OR
+
+Depends on:
+- Blocktime
+- Blocksize
+
+Throughput = Avg(Blocksize) / Avg(Blocktime)
+
+KB / S
+
+Latency
 
 ### (Security)
 
@@ -72,7 +84,7 @@ Security describes the difficulty to overtake the blockchain. It depends on the 
 
 Security = SpecificOvertakeValue * Avg( Hashrate ) * (costs / hash) / time
 
-### Energy consumption
+### (Energy consumption)
 Depends on:
 - Hashrate
 - Costs / Hash
@@ -82,6 +94,8 @@ Energy consumption describes the power that is needed to run the blockchain for 
 
 (Avg( Hashrate ) * time * cost / hash) * NumberOfMiners
 
+Wh?
+
 ### Latency
 
 Depends on:
@@ -89,6 +103,10 @@ Depends on:
 - Completion Time
 
 Latency = Avg(CompletionTime - DeploymentTime)
+
+Seconds
+
+
 
 ## Comparison of different blockchain technologies
 
