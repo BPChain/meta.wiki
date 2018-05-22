@@ -1,6 +1,6 @@
 To translate a BPMN diagram into the desired XES log, one can make use of the [Scylla](https://bpt.hpi.uni-potsdam.de/Public/scylla) process simulator. In order to be able to use our implementation one has to pay attention to a couple of specialties:
 - The simulation is executed on the blockchain in :exclamation:**real time**:exclamation:, not in the short time that Scylla needs for simulating the processes. Keep this in mind when running a scenario on the blockchain.
-- The data to be stored on the blockchain has to be modelled as **BPMN data objects**. This also comes with a small adjustments in the simulation configuration file, mentioned below.
+- The data to be stored on the blockchain has to be modelled as **BPMN data objects**. This also comes with a small adjustment in the simulation configuration file, mentioned below.
 
 For each writing activity to a data object one has to specify in the data object what is written to it. In our approach the *what* isn't as relevant, as we store only mock data on the chains. More interesting for our use case is the *payload* of the data object. For our approach to work one should therefore specify it as follows in the simulation configuration file:
 
