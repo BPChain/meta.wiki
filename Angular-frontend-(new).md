@@ -12,6 +12,16 @@
 - services can be accessed by multiple components (selected Chain)
 - Result visualization (Snackbars)
 
+## User state
+
+### logged out
+
+- only data display and chain selection
+
+### logged in
+
+- many more options
+
 ## Data visualization
 
 ### Parameters
@@ -24,6 +34,7 @@
 
 ### Metrics
 
+- bar chart (Chart.js)
 - calculated by MetricCalculatorHelper
 - using parameters
 - calculated for the selected timespan
