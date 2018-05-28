@@ -2,6 +2,10 @@
 
 ## Concept
 
+- one pager
+- all info at one place
+- display only relevant settings (for current state)
+
 ## API-Server communication
 
 - calls via services
