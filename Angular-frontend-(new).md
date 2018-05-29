@@ -94,17 +94,28 @@ The parameters can be accessed from the API-Server. They describe the live state
 
 ### Create a scenario
 
+![scenario-creation](https://github.com/BPChain/meta/blob/master/pictures/frontend/Scenario-creation.png)
+
 - select create to create manually
 - name, description, numberOfNodes, transactionInterval, Payload
 - transactionInterval & Payload slider are bordered
 
 ### Upload a scenario
 
+![scenario-upload](https://github.com/BPChain/meta/blob/master/pictures/frontend/Upload.png)
+
 - dropzone
 - upload .xes-file
 - name, description necessary 
 
 ## Recordings
+
+1.
+![recording](https://github.com/BPChain/meta/blob/master/pictures/frontend/recording_1.png)
+2.
+![record](https://github.com/BPChain/meta/blob/master/pictures/frontend/Recording.png)
+3.
+![replay](https://github.com/BPChain/meta/blob/master/pictures/frontend/replay.png)
 
 - start recording / stop recording
 - recordings are global | state will be updated to 'recording' + timer
