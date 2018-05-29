@@ -32,6 +32,10 @@ To gather public chain data, the API-Server accesses the provided API of servera
 
 To gather information about our private block chain, the API-Server provides an interface for all docker nodes that are involved in the current block chain setting. The nodes can push their information on the server via a socket and the server selects and stores relevant data.
 
+### Data Aggregation
+
+Private chain data comes in at a rate we might not be able to handle, and so incoming data could get dropped while processing it from a single buffer. To prevent inaccurate aggregations, we use [multiple buffering](https://en.wikipedia.org/wiki/Multiple_buffering). A given buffer A is active and collects private chain data. After a certain time, another Buffer B is turned active and collects the private data instead of A, while Buffer A is aggregated and the aggregated data is stored in the databse. Afterwards, A is flushed and then becomes active, while B is agggegated. This prevents data from being dropped and furthermore keeps the number of Items needed to be stored in the database low (thereby keeping I/O low) while being accurate enough for our use case.
+
 ## Make data accessable
 
 Our API-Server provides an interface via a http-express server. It responds to data requests with a JSON-string.
