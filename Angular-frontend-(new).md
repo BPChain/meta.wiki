@@ -8,7 +8,7 @@
 
 ## Concept
 
-![overview](https://github.com/BPChain/meta/blob/master/pictures/frontend/overview.PNG)
+![overview](https://github.com/BPChain/meta/blob/master/pictures/frontend/Overview.png)
 
 Our main concept was design the new frontend as a one page website. We created two bars, one to set the chain parameters and other settings and one to display the data, so you do not have to switch between the configuration and the analytical part and can observe the changes immediately. To avoid having too many input fields and indicators, we hide of the frontend that are not relevant for the current user experience. 
 
