@@ -62,6 +62,15 @@ Another approach to store the data correctly with good performance is to provide
 
 The Frontend can use our API-calls to access the data. The number of items responding to the Frontend is limited to 10.000.
 
+## Enacting Scenarios
+
+Scenarios can either be provided in the form of Scylla logs or defined by an interval, a payload size and a required number of miners. Uploaded Scylla logs will be parsed and stored, while the manually defined scenarios get translated into a format similar to that of a parsed Scylla log.
+A scenario can be identified by a name and started on various chains via the frontend - when a chains' parameters are changed and a scenario name is provided, the scenario gets sent to the specified chain on the specified target and executed there.
+
+## Recording and Replaying of Execution Data
+
+The incoming data might be of interest to other viewers at a later point in time. Endpoints to start, stop, and cancel a recording are in place. A recording is started with its' name provided. When recording is stopped, an entry in the database with the recording name, its start and end time and all recorded chains and their target system, is stored. The frontend then can get a list of all recordings and trigger a normal chain data request for the stored chains and targets with the recording start and end time as a timeframe. Thus, we don't have to store the same chain data twice (once as it comes in and once for replaying) and instead can even use the same endpoint and table.
+
 ## Deployment on the BPT-Server
 
 To deploy our server on the BPT-Server we secured our database by enabling authentication. The Server is now accessible via the BPT-Server.
