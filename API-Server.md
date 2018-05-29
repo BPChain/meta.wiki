@@ -14,7 +14,7 @@ or
 ```bash
 npm run apidoc
 ``` 
-in the api-server root directory after installing all node modules.
+in the api-server root directory after installing all node modules. To inspect the results, take a look at `apidoc.md` or open `doc/index.html`
 
 ## Docker architecture
 
