@@ -47,9 +47,13 @@ The data is visualized by charts in the data-visualization-bar component. The di
 
 ### Parameters
 
+![parameters](https://github.com/BPChain/meta/blob/master/pictures/frontend/Parameters.png)
+
 The parameters can be accessed from the API-Server. They describe the live state of the blockchain. We choose a line chart to give an overview over the behavior of the chain for the last minutes / hours. To correctly display the data we integrated the time series bar from Plotly.js. To simplify the comparison of multiple chains, we display all selected chains in the same chart. Because you can only compare the values of same parameters with each other, we added a parameter selection menu below the chart. The chart data adapts to the selected parameter immediately. 
 
 ### Metrics
+
+![metrics](https://github.com/BPChain/meta/blob/master/pictures/frontend/Metrics.png)
 
 - bar chart (Chart.js)
 - calculated by MetricCalculatorHelper
@@ -78,6 +82,8 @@ The parameters can be accessed from the API-Server. They describe the live state
 - avg(CpuUsage) * Faktor
 
 ## Chain configuration
+
+![configuration](https://github.com/BPChain/meta/blob/master/pictures/frontend/Configurator.png)
 
 - individual configuration options for different chains
 - parses chain info from API-Server
