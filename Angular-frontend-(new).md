@@ -20,15 +20,22 @@ The only exception is the chain-selector service. This service stores the state 
 
 ## User state
 
-### logged out
+The user state defines the configuration options a user has to manipulate the current state of the backend. There are two states: authenticated and not authenticated. The different interfaces are not implemented by redirection. The user stays on the same site but the state changes controls the rendering of some components. 
 
-- only data display and chain selection
+### not authenticated
 
-### logged in
+While not authenticated, the user has no options to control or manipulate the state in the background. The user is only allowed to select currently active chains and display the live data (parameters and metrics).
 
-- many more options
+### authenticated
+
+An authenticated user has more options. The user has complete access to:
+- chain parameter configuration
+- start, stop and display recordings (recordings are global events, only one recording at a time)
+- create, upload and start scenarios 
 
 ## Data visualization
+
+The data is visualized by charts in the data-visualization-bar component. The displayed data depends on the current chain selection for live data or the chain selection of a recording. The time span of the live recording can be changed via the selection above the line chart (parameter display). It updates its data every 15 seconds or when a state change is performed. (new chain selection or new display time selection).
 
 ### Parameters
 
