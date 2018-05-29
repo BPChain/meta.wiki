@@ -7,11 +7,13 @@ Our main concept was design the new frontend as a one page website. We created t
 ## API-Server communication
 
 The whole API-server communication is encapsulated in different services. (src/app/services/) They are semantically divided into following parts:
+
 - user-authentication (handles user login / logout and current state operations)
 - data-retriever (accesses the live chain data from the API server)
 - parameter-configurator (sends chain parameter changes and receives current chain state)
 - recording-handler (starts / stops recordings and receives recording data for the visualization)
 - scenario-configurator (creates new scenarios via upload or manual configuration and receives all stored scenarios)
+
 The whole communication takes place via the HTTP protocol. Every method returns an observable object for the component. The component has to handle errors by itself. This leads to more accurate error messages for the user. The response of request are visualized as snack bars at the bottom of the screen. 
 
 The only exception is the chain-selector service. This service stores the state of the current selected chains. Services can be injected into other components to have a consistent state between both components. This is important for the communication between the data-visualization-bar component and the chain-data-source-selector component to update the charts according to the current selection.
