@@ -4,90 +4,17 @@ The API-Server is responsible for collecting data from public and private chains
 
 ## API
 
-### Access data
+For a detailed API information, take a look at the [API Documentation](https://github.com/BPChain/meta/wiki/API-Documentation). 
 
-You will always receive a list of objects with the format (example):
-
-```javascript
-[
-  {
-    "_id": "5a3137b183ad4b001eca0f4d",
-    "avgBlocktime": 15.0965,
-    "avgHashrate": 19563481,
-    "numberOfMiners": 57116,
-    "numberOfWorkers": 159521,
-    "timeToNextEpoch": 212317.176,
-    "timeStamp": 1513174961089,
-    "chain": "ethereum",
-    "__v": 0
-  }
-]
-```
-
-#### Access chain data
-
-The accessibility parameter has to be set to 'public' or 'private'.
-
-```url
-http://localhost:2020/api/:accessibility/:chainName
-```
-To access the last n items:
-
-```url
-http://localhost:2020/api/:accessibility/:chainName?numberOfItems=n
-```
-Or to access items in a specific timeframe x-y 
-
-(the time has to be formatted as UTC standard e.g.: 2017-12-19T11:00:06.000Z):
-```url
-http://localhost:2020/api/:accessibility/:chainName?startTime=x&endTime=y
-```
-
-Or to access a specific amount of items in a specific timeframe x-y 
-
-(the time has to be formatted as UTC standard e.g.: 2017-12-19T11:00:06.000Z):
-```url
-http://localhost:2020/api/:accessibility/:chainName?startTime=x&endTime=y&numberOfItems=z
-```
-
-The maximum number of items you can access is fixed to 10.000.
-
-#### Access logs
-
-To print out the logs of the server you can simply access them via this link:
-
-```url
-http://localhost:2020/log?startTime=v&endTime=w&numberOfItems=x&logLevel=y
-```
-
-The time has to be formatted as UTC standard. Currently the standard number of log entries that will be returned is set to 1000. You can increase this number with the numberOfItems parameter. The logLevel parameter can be set to:
-- trace
-- debug
-- info
-- warn
-- error
-- fatal
-
-### Send data
-
-Create a connection to
-
-```url
-ws://localhost:3030/
-```
-
-and send the data as JSON-Strings with the following format (example):
-
-```javascript
-{
-  “hostId”: “5a3137b183ad4b001eca0f4d”,
-  “isMining”: 1,
-  “gasPrice”: 18000000,
-  “hashrate”: 42,
-  “avgBlocktime”: 20,
-  “avgDifficulty”: 78
-}
-```
+The documentation was created via `apidoc` and `apidoc-markdown` by running 
+```bash
+apidoc -i ./components && apidoc-markdown -p doc -o apidoc.md
+``` 
+or 
+```bash
+npm run apidoc
+``` 
+in the api-server root directory after installing all node modules.
 
 ## Docker architecture
 
