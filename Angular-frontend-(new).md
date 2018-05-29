@@ -1,5 +1,12 @@
 # Frontend
 
+## Tech stack
+
+- Angular 5
+- Angular Material
+- Chart.js
+- Plotly.js
+
 ## Concept
 
 Our main concept was design the new frontend as a one page website. We created two bars, one to set the chain parameters and other settings and one to display the data, so you do not have to switch between the configuration and the analytical part and can observe the changes immediately. To avoid having too many input fields and indicators, we hide of the frontend that are not relevant for the current user experience. 
@@ -39,11 +46,7 @@ The data is visualized by charts in the data-visualization-bar component. The di
 
 ### Parameters
 
-- line chart (Plotly.js)
-- timeline-chart (set time span top right)
-- Parameter selection
-- direct comparison of multiple chains
-- live
+The parameters can be accessed from the API-Server. They describe the live state of the blockchain. We choose a line chart to give an overview over the behavior of the chain for the last minutes / hours. To correctly display the data we integrated the time series bar from Plotly.js. To simplify the comparison of multiple chains, we display all selected chains in the same chart. Because you can only compare the values of same parameters with each other, we added a parameter selection menu below the chart. The chart data adapts to the selected parameter immediately. 
 
 ### Metrics
 
