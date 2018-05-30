@@ -49,17 +49,20 @@ The data is visualized by charts in the data-visualization-bar component. The di
 
 ![parameters](https://github.com/BPChain/meta/blob/master/pictures/frontend/Parameters.png)
 
-The parameters can be accessed from the API-Server. They describe the live state of the blockchain. We choose a line chart to give an overview over the behavior of the chain for the last minutes / hours. To correctly display the data we integrated the time series bar from Plotly.js. To simplify the comparison of multiple chains, we display all selected chains in the same chart. Because you can only compare the values of same parameters with each other, we added a parameter selection menu below the chart. The chart data adapts to the selected parameter immediately. 
+The parameters can be accessed from the API-Server. They describe the live state of the blockchain. We choose a line chart to give an overview over the behavior of the chain for the last minutes / hours. To correctly display the data we integrated the time series bar from Plotly.js. To simplify the comparison of multiple chains, we display all selected chains in the same chart. Because you can only compare the values of same parameters with each other, we added a parameter selection menu below the chart. The chart data adapts to the selected parameter immediately. Selectable parameters are:
+- Number of hosts
+- Number of miners
+- Hashrate
+- Blocktime
+- Blocksize
+- Transactions per Block
+- Difficulty
 
 ### Metrics
 
 ![metrics](https://github.com/BPChain/meta/blob/master/pictures/frontend/Metrics.png)
 
-- bar chart (Chart.js)
-- calculated by MetricCalculatorHelper
-- using parameters
-- calculated for the selected timespan
-- live
+The metrics are displayed below the parameter chart. They are being calculated using the parameters (of the current live time selection or replay) from the API-Server. All calculation methods are performed by the MetricCalculatorHelper. (src/app/data-visualization-bar/metric-calculation-helper).
 
 #### Mining Time
 
@@ -67,7 +70,7 @@ The parameters can be accessed from the API-Server. They describe the live state
 
 #### Stability
 
-- deviation(Blocktime)
+- 1 / deviation(Blocktime)
 
 #### Throughput
 
@@ -79,7 +82,7 @@ The parameters can be accessed from the API-Server. They describe the live state
 
 #### Energy consumption
 
-- avg(CpuUsage) * Faktor
+- minCpuConsumption + (minCpuConsumption - maxCpuConsumption) * avg(CpuUsage) / 100 * numberOfCpus
 
 ## Chain configuration
 
