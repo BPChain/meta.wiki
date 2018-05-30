@@ -71,6 +71,8 @@ Class that instanciates a DoubleBuffer and exposes route for Blockchain nodes to
 
 ### ActiveChains
 
+Holds the state of the simulation networks (which chain with number of hosts and miners), the running scenario (name, transaction period and payload size) and recordings (name, startTime and recording state).
+
 ### BufferAggregator
 
 ### BufferAggregatorHelper
