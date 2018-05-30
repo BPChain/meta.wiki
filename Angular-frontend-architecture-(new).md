@@ -60,20 +60,42 @@ setChainParameters(parameters: object): Observable<string>
 
 ### Interface
 
-
+```javascript
+chainInfo(): Observable<string>
+setChainParameters(parameters: object): Observable<string>
+startChain(chainName: string, target: string): Observable<string>
+stopChain(chainName: string, target: string): Observable<string>
+switchChainTo(chainToStop: string, chainToStart: string, target: string): Observable<string>
+```
 ## Recording-handler
 
 ### Interface
 
+```javascript
+replaying: boolean
+recordingTimes: object
+selectedRecordingChains: ChainSelection
+```
 
 ## Scenario-configurator 
 
 ### Interface
 
+```javascript
+upload(object): Observable<string>
+createScenario(object): Observable<string>
+getScenarios(): Observable<Object>
+getScenario(id: string): Observable<Object>
+```
 
 ## User-authentication
 
 ### Interface
 
+```javascript
+authenticate(username: string, password: string): Observable<boolean>
+checkAuthenticationStatus(): Observable<string>
+logout(): Observable<string>
+```
 
 # Components
