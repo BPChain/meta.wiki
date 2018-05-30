@@ -74,11 +74,60 @@ A route for logging the user in. Uses `UserHandler.validateUser()` to validate a
 
 ## DataStorageAccessor
 
+### HandleGetStatisticsFactory
 
-* LoggerHandler
-* PrivateChainConfigurator
-* PrivateChainDataCollector
-* PublicChainDataCollector
-* ScyllaLogParser
-* FrontendRouting
-* DatabaseConnector
+Factory method for route function for statistics api. Provides different filters for accessing chain data.
+
+### DataRequests
+
+Provides implementation of the different requests exposed by rhe HandleGetStatisticsFactory.
+
+## LoggerHandler
+
+### DisplayLogsFactory
+
+### CreateLogger
+
+### LogHTMLGenerator
+
+### Schema
+
+## PrivateChainConfigurator
+
+### BlockchainController
+
+### PrivateConfigurator
+
+### FormatConverter
+
+## PrivateChainDataCollector
+
+### DataCollector
+
+### ActiveChains
+
+### BufferAggregator
+
+### BufferAggregatorHelper
+
+### CheckJsonContent
+
+### DoubleBuffer
+
+### EthereumSchema
+
+### EthereumStorage
+
+## PublicChainDataCollector
+
+## ScyllaLogParser
+
+### UploadFactory
+
+### ScyllaParser
+
+### ScyllaSchema
+
+## FrontendRouting
+
+## DatabaseConnector
