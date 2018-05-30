@@ -1,6 +1,6 @@
 # Blockchain backend
 
-## How it works
+## Docker structure
 
 For the simulation of a private blockchain we use docker-containers. Each blockchain node is a single docker-container. At the moment we have three blockchain implementations deployed: Ethereum, XAIN and Multichain.
 
