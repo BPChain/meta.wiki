@@ -15,7 +15,9 @@ In XAIN the docker container are the same.
 ## Blockchain node data retrieval
 
 The blockchain nodes (eth_node, xain_node, multichain_slave) retrieve the following data and send it to our API server:
+
 **Hashrate, Blocktime, Block-difficulty, Transaction/Block**
+
 As we send the same data for each blockchain, we generalized the implementation and created the Statistics_reader package. It makes adding a new blockchain easy, as the only change necessary is to rewrite the data_collection.py and create an adapter class for the specific blockchain.
 
 ## Blockchain simulation
