@@ -22,6 +22,10 @@ As we send the same data for each blockchain, we generalized the implementation 
 
 ## Blockchain simulation
 
+As stated above the contract_deployer of each Blockchain are responsible to orchestrate the scenario execution.
+
+We generalized that too by adding 
+
 
 
 
