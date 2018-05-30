@@ -20,7 +20,6 @@ This line imports an existing docker image with all its dependencies. This image
 You will also find a docker-compose file. Docker-compose is used when you want to use the same image multiple times, which is the case for us as we want to simulate multiple eth_nodes.
 
 Important attributes are volumes, entrypoint and network.
-- Volumes mount folders from the host system to the docker image, so files can be transferred easily, i.e ``      /home/jonas.cremerius/logging:/logging:rw `` mounts the folder ``/home/jonas.cremerius/logging`` on the host system to the folder ``/logging`` in the docker image. :rw describes the permissions, in this case read and write.
 
 - Entrypoint defines which script should be run first when the setup is finished. In our case ``entrypoint: /root/files/start_eth_node.sh`` says that the script start_eth_node.sh should be executed after startup.
 
@@ -53,32 +52,3 @@ To get this information just call ``{contract.name}.abi`` and ``{contract.name}.
 
 From now everyone can call ``var {contract.name} = eth.contract(ABI).at(Address)`` and gets a copy of the smart contract.
 
-## Truffle
-To use truffle please pull from the truffle branch.
-
-Having run docker-compose you can access the nodes by typing the following command: ``docker exec -ti node_eth_node_1  /bin/bash``
-
-Open the path root/files/EVAPCoin --> This is our truffle project
-
-Please use only one node for deployment. This is the master node. Please use the master directory for the scripts only! Here you can just type in ``truffle migrate --network dev`` This will deploy the smart contract. 
-
-Please remember the output of this command as it prints the address of the contract, e.g. ``EVAPCoin: 0xdad5694b171735c42e69f1424868ec2e6a3a4450``
-
-Now the contract is deployed, so scripts can be started. On the master node you can use all scripts by typing truffle exec <script.name> --network dev
-
-There is one exception for sendTransaction, it requires parameters. The first one is the reciever address and the second one is the value to be transferred, e.g. ``truffle exec sendTransaction.js 
-"0xbe760ad03ea396f1f2fbc6664baacd913410345b" 10  --network dev``
-
-On the slave node it is a little bit different. We always have to give one additional parameter which is the contracts address which should be as above ``EVAPCoin: 0xdad5694b171735c42e69f1424868ec2e6a3a4450``, e.g. the sendTransaction.js looks a bit different: ``truffle exec sendTransaction.js 0xdad5694b171735c42e69f1424868ec2e6a3a4450
-"0xbe760ad03ea396f1f2fbc6664baacd913410345b" 10  --network dev``
-
-Please note that if you changed the smart contract, you have to update the abi in the attachToContract.js. You get the abi by running the getAbi.js on the master. Just paste it into the script.
-
-## Truffle execution
-
-Just use the command docker-compose up --build
-Then on each node execute the startSimulation script by typing ``node startSimulation.js [intervalInMs]``, e.g. ``node startSimulation.js 10000`` --> Now this node will send a transaction each 10 seconds.
-
-That's it. The nodes won't start for a while when you just started the blockchain because the contract needs to be deployed. For that we need ether, so the node has to start mining. So be patient :)
-
-After 3 minutes, everything should be up and running
