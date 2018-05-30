@@ -2,7 +2,7 @@
 
 ## Docker structure
 
-For the simulation of a private blockchain we use docker-containers. Each blockchain node is a single docker-container. At the moment we have three blockchain implementations deployed: Ethereum, XAIN and Multichain.
+For the simulation of a private blockchain we use docker-containers. Each blockchain node is a single docker-container. At the moment we have three blockchain implementations deployed: 
 [`Ethereum`](https://github.com/BPChain/private-ethereum)
 [`XAIN`](https://github.com/BPChain/private-xain)
 [`Multichain`](https://github.com/BPChain/private-multichain)
