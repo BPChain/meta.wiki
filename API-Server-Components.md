@@ -22,21 +22,32 @@ to ensure that certain requests can only be done by authenticated users.
 
 ### HandleGetStatisticsFactory
 
-Factory method for route function for statistics api. Provides different filters for accessing chain data.
+Factory method for route function for statistics api. It provides different filters for accessing chain data, such as getting only a certain number of items or for
+a specified timespan.
 
 ### DataRequests
 
-Provides implementation of the different requests exposed by rhe HandleGetStatisticsFactory.
+Provides implementation of the different requests exposed by the HandleGetStatisticsFactory.
 
 ## LoggerHandler
 
+Provides a logger that loggs both to the console and the database, and then can be retrieved via a route and displayed in the browser for remote diagnostics.
+
 ### DisplayLogsFactory
+
+Provides a route to display logs in the browser. Both the number of items and the log level can be specified.
 
 ### CreateLogger
 
+Creates the logger that loggs both to the console and the database, with various log levels.
+
 ### LogHTMLGenerator
 
+Returns a html string containing the requested log.
+
 ### Schema
+
+The mongoose schema for storing logs in the database.
 
 ## PrivateChainConfigurator
 
@@ -70,9 +81,16 @@ Provides implementation of the different requests exposed by rhe HandleGetStatis
 
 ### UploadFactory
 
+Is responsible for recieving, parsing, and storing Scylla logs and manually created scenarios.
+Also exposes a method to get a list of all scenarios and filter by their id.
+
 ### ScyllaParser
 
+Recieves a Scylla log and parses it into a format that the different blockchains in the backend can use.
+
 ### ScyllaSchema
+
+The mongoose database schema for storing parsed Scylla logs and scenarios in the database and read them at a later point.
 
 ## FrontendRouting
 
