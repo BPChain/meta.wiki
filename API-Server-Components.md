@@ -53,9 +53,15 @@ The mongoose schema for storing logs in the database.
 
 ### BlockchainController
 
+Holds the state of all running private blockchain. Starts a websocket server to which backend controllers and monitors connect. It is also used to send messages to the blockchain controllers identifierd by their target system.
+
 ### PrivateConfigurator
 
+Provides routes for getting and setting the state of all running private chains and their parameters. When a scenario is started via the frontend, it looks up the scenario from the database and sends the scenario content to the cains.
+
 ### FormatConverter
+
+Formats a scenario defined by payloadSize, period, and number of nodes into a format similar to that of a parsed scylla log.
 
 ## PrivateChainDataCollector
 
