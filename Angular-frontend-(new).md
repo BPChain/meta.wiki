@@ -88,10 +88,8 @@ The metrics are displayed below the parameter chart. They are being calculated u
 
 ![configuration](https://github.com/BPChain/meta/blob/master/pictures/frontend/Configurator.png)
 
-- individual configuration options for different chains
-- parses chain info from API-Server
-- adapts state to chain state
-- different configurations for same chain on different target systems
+All chains can be configured individually on each target. The customization menu adapts to the possible customization options provided by the API-server. To provide the current state of the chains and the targets, the Configurator polls the status information from the API-Server. New configuration options appear if all other necessary options are selected. (e.g.: Chain / Scenario Configuration)
+Additionally to the chain configuration you can select the scenario that you want to start on the selected chain. 
 
 ## Scenario configuration
 
@@ -99,30 +97,24 @@ The metrics are displayed below the parameter chart. They are being calculated u
 
 ![scenario-creation](https://github.com/BPChain/meta/blob/master/pictures/frontend/Scenario-creation.png)
 
-- select create to create manually
-- name, description, numberOfNodes, transactionInterval, Payload
-- transactionInterval & Payload slider are bordered
+If you want to create your own scenario, you can upload a scylla log file or select the Create field in the scenario selection (Configurator). Now you can create a generic scenario with a minimum number of chain nodes, a transaction interval and a payload size. The transaction interval and the payload size are bordered by the slider to avoid a denial of service. When you create a new scenario the selection will update itself and provide the new scenario. 
 
 ### Upload a scenario
 
 ![scenario-upload](https://github.com/BPChain/meta/blob/master/pictures/frontend/Upload.png)
 
-- dropzone
-- upload .xes-file
-- name, description necessary 
+To upload a scenario you simply create a scenario log with scylla (.xes-file). Drag it into the upload box and add a name and a description to upload it. 
 
 ## Recordings
 
-1.
 ![recording](https://github.com/BPChain/meta/blob/master/pictures/frontend/recording_1.png)
-2.
+
+Start a recording by adding a name and clicking the recording button. 
+
 ![record](https://github.com/BPChain/meta/blob/master/pictures/frontend/Recording.png)
-3.
+
+Recordings are global so everyone can see the current recording and a counter which displays the time the recording is already running.
+
 ![replay](https://github.com/BPChain/meta/blob/master/pictures/frontend/replay.png)
 
-- start recording / stop recording
-- recordings are global | state will be updated to 'recording' + timer
-- display recording
--- new selectable chain menu
--- blur menus that are not relevant 
--- display whole recording
+Select a recording to replay it. The graphs will show the whole recording parameters and calculated metrics. You can select the chains individually in a new chain menu. Other menus will disappear until the replay stops because they are not relevant at the time.
