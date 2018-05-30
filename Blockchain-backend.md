@@ -19,7 +19,7 @@ The blockchain nodes (eth_node, xain_node, multichain_slave) retrieve the follow
 **Hashrate, Blocktime, Block-difficulty, Transaction/Block**
 
 As we send the same data for each blockchain, we generalized the implementation and created the Statistics_reader package. It makes adding a new blockchain easy, as the only change necessary is to rewrite the data_collection Python script and create an adapter class for the specific blockchain.
-['blockchain_statistics_readout'](https://github.com/BPChain/blockchain_statistics_readout)
+[`blockchain_statistics_readout`](https://github.com/BPChain/blockchain_statistics_readout)
 ## Blockchain simulation
 [`scenario-orchestration-service`](https://github.com/BPChain/scenario-orchestration-service)
 As stated above the contract_deployer of each Blockchain are responsible to orchestrate the scenario execution.
