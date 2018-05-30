@@ -1,4 +1,4 @@
-# Data Aggregator
+# Blockchain backend
 
 ## How it works
 
