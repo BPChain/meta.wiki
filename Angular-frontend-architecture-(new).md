@@ -9,19 +9,23 @@ Directory: /src/app/services/
 
 #### ChainItem
 
+```javascript
 name: string,
-
 target: string,
+```
 
 #### ChainSelection
 
+```javascript
 isEmpty(): boolean
+```
 
 #### ChainSelectorService
 
+```javascript
 selectedChains: ChainSelection
-
 setSelectedChains(selectedChains: ChainSelection): void
+```
 
 ## Data-retriever
 
@@ -41,7 +45,16 @@ numberOfMiners: Array<number>
 timestamp: Array<string>
 target: string
 ```
+#### DataRetrieverService
 
+```javascript
+getPublicChainApiData(chain: string, timeSpan: object): Observable<ChainData>
+getPrivateChainApiData(chain: string, target: string, timeSpan: object): Observable<ChainData>
+getChainData(selectedChains: ChainSelection, timeSpan): Observable<Array<ChainData>>
+getReplayApiData(chain: string, target: string, startTime: string, endTime: string): Observable<object>
+chainInfo(): Observable<string>
+setChainParameters(parameters: object): Observable<string>
+```
 
 ## Parameter-configurator
 
