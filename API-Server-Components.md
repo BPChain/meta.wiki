@@ -83,7 +83,11 @@ Holds the state of the simulation networks (which chain with number of hosts and
 
 ### EthereumSchema
 
+The mongoose schema for storing temp private data in the database.
+
 ### EthereumStorage
+
+The mongoose schema for storing aggregated private in the database.
 
 ## PublicChainDataCollector
 
