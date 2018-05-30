@@ -184,6 +184,12 @@ api-server
 	GET /scenarios
 
 
+### Parameters
+
+| Name    | Type      | Description                          |
+|---------|-----------|--------------------------------------|
+| id			| String			| **optional** <p>Id of the scenario to filter for</p>							|
+
 ## Upload a Scylla Log
 
 
@@ -227,7 +233,7 @@ api-server
 
 	POST /user/login
 
-
+https://github.com/BPChain/meta/wiki/API-Documentation
 ### Parameters
 
 | Name    | Type      | Description                          |
