@@ -5,8 +5,11 @@
 For the simulation of a private blockchain we use docker-containers. Each blockchain node is a single docker-container. At the moment we have three blockchain implementations deployed: Ethereum, XAIN and Multichain.
 
 In Ethereum we have three different types of docker-images. The first image is the eth_node, which is started for each blockchain participant. It is mining on the blockchain, sending statistics as Hashrate, Blocktime etc. to the API Server and executes transactions for the scenario. 
+
 The second image called bootstrap creates the bootstrap container which is used for initial configuration of the blockchain and to interconnect all participants on the same blockchain. 
+
 The third container is the eth_contract_deployer which is used to run the scenarios generated in Scylla. It deploys the smart contract and orchestrates the scenario execution.
+
 In XAIN the docker container are the same.
 
 
