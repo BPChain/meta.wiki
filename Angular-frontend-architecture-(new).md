@@ -5,7 +5,7 @@ Directory: /src/app/services/
 
 ## Chain-selector
 
-### Interface
+### Interfaces
 
 #### ChainItem
 
@@ -25,7 +25,22 @@ setSelectedChains(selectedChains: ChainSelection): void
 
 ## Data-retriever
 
-### Interface
+### Interfaces
+
+#### ChainData
+
+```javascript
+access: string
+avgBlocktime: Array<number>
+avgDifficulty: Array<number>
+avgGasPrice: Array<number>
+avgHashrate: Array<number>
+chainName: string
+numberOfHosts: Array<number>
+numberOfMiners: Array<number>
+timestamp: Array<string>
+target: string
+```
 
 
 ## Parameter-configurator
