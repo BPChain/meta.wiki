@@ -10,6 +10,7 @@ Directory: /src/app/services/
 #### ChainItem
 
 name: string,
+
 target: string,
 
 #### ChainSelection
@@ -19,6 +20,7 @@ isEmpty(): boolean
 #### ChainSelectorService
 
 selectedChains: ChainSelection
+
 setSelectedChains(selectedChains: ChainSelection): void
 
 ## Data-retriever
