@@ -67,6 +67,8 @@ Formats a scenario defined by payloadSize, period, and number of nodes into a fo
 
 ### DataCollector
 
+Class that instanciates a DoubleBuffer and exposes route for Blockchain nodes to POST their simulation data to.
+
 ### ActiveChains
 
 ### BufferAggregator
