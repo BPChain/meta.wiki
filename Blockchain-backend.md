@@ -12,6 +12,10 @@ The third container is the eth_contract_deployer which is used to run the scenar
 
 In XAIN the docker container are the same.
 
+## Blockchain node data retrieval
+
+## Blockchain simulation
+
 
 
 
