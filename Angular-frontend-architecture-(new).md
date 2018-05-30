@@ -7,36 +7,43 @@ Directory: /src/app/services/
 
 ### Interface
 
-### Description
+#### ChainItem
+
+name: string,
+target: string,
+
+#### ChainSelection
+
+isEmpty(): boolean
+
+#### ChainSelectorService
+
+selectedChains: ChainSelection
+setSelectedChains(selectedChains: ChainSelection): void
 
 ## Data-retriever
 
 ### Interface
 
-### Description
 
 ## Parameter-configurator
 
 ### Interface
 
-### Description
 
 ## Recording-handler
 
 ### Interface
 
-### Description
 
 ## Scenario-configurator 
 
 ### Interface
 
-### Description
 
 ## User-authentication
 
 ### Interface
 
-### Description
 
 # Components
