@@ -58,16 +58,6 @@ api-server
 	GET /chain
 
 
-### Parameters
-
-| Name    | Type      | Description                          |
-|---------|-----------|--------------------------------------|
-| fileName			| String			|  <p>Name of the uploaded scenario</p>							|
-| description			| String			| **optional** <p>String desribing the scenario</p>							|
-| payloadSize			| Number			|  <p>Payload size of each transaction</p>							|
-| period			| Number			|  <p>The period time of transactions</p>							|
-| numberOfNodes			| Number			|  <p>The number of nodes for this scenario</p>							|
-
 ## Set Chain Parameters
 
 
