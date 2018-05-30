@@ -113,7 +113,7 @@ Start a recording by adding a name and clicking the recording button.
 
 ![record](https://github.com/BPChain/meta/blob/master/pictures/frontend/Recording.png)
 
-Recordings are global so everyone can see the current recording and a counter which displays the time the recording is already running.
+Recordings are global events. Everyone can see the current recording and a counter which displays the time the recording is already running. There can be only one recording simultaneously.
 
 ![replay](https://github.com/BPChain/meta/blob/master/pictures/frontend/replay.png)
 
