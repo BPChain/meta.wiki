@@ -24,7 +24,7 @@ The blockchain nodes (eth_node, xain_node, multichain_slave) retrieve the follow
 
 As we send the same data for each blockchain, we generalized the implementation and created the [`blockchain_statistics_readout`](https://github.com/BPChain/blockchain_statistics_readout) package. It makes adding a new blockchain easy, because the only change necessary is to rewrite the data_collection Python script and create an adapter class for the specific blockchain.
 
-## Blockchain simulation
+## Blockchain scenario simulation
 
 As stated above the contract_deployer of each Blockchain is responsible to orchestrate the scenario execution. It has control of all participating nodes on the blockchain and orders them to make a transaction at a given time.
 
