@@ -141,6 +141,12 @@ The main component is the app.component. This is the entry point for the constru
 
 The data-visualization-bar is responsible for fetching, distributing and displaying actual data. It provides two main parts: The parameter visualization and the metric visualization. It is also responsible for calculating the metrics for the given parameters (metric-calculation-helper). The first part is composed by 3 elements. A time span selection, the line chart to display data and a toggle group to select the parameter that should be displayed on the line chart. 
 The second part is an amount of bar charts that receive the metric that should be displayed. 
+Following metrics will be calculated and provided for the charts: 
+- Mining time
+- Stability
+- Energy consumption
+- Data transfer
+- Throughput
 
 ### Charts
 
