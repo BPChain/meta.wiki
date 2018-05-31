@@ -75,11 +75,19 @@ Holds the state of the simulation networks (which chain with number of hosts and
 
 ### BufferAggregator
 
+BufferAggregator contains the functions to aggregate and the buffered private data.
+
 ### BufferAggregatorHelper
+
+BufferAggregatorHelper contains the database queries to aggregate the received values and to create and initialize database storages.
 
 ### CheckJsonContent
 
+Checks whether a received object sent by a private chain node is valid in terms of containing right data fields and datatypes.
+
 ### DoubleBuffer
+
+Class of the double buffer to store incoming private chain data. Creates two buffers and switches the active (where incoming data gets stored) in a defined period. After the buffers are switched, the filled one gets aggregated and stored to the database.
 
 ### EthereumSchema
 
