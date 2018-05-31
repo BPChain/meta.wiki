@@ -110,3 +110,33 @@ logout(): Observable<string>
 ```
 
 # Components
+
+App component
+
+## Configuration-Bar (selection-bar)
+
+### Parameter-setter
+
+#### Scenario-selector
+
+#### Scenario-creator
+
+### Chain-data-source-selector
+
+### Chain-recorder
+
+### Chain-recorder-display
+
+### File-reader
+
+## Visualization-Bar (data-visualization-bar)
+
+### Charts
+
+#### Plotly-linechart
+
+#### Plotly-barchart
+
+# Styling
+
+To style our components we use the Angular Material framework. Additionally to the already styled components we used SASS in combination with the local styling of Angular. Every component has a .scss-file in the directory that is used to style only this component. 
