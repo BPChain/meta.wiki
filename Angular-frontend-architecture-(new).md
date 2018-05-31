@@ -117,9 +117,11 @@ The frontend is splitted into separate components. All components compose out of
 - .ts.spec-file (responsible for testing the component)
 - .scss-file (responsible for styling the component)
 
-The main database 
+The main component is the app.component. This is the entry point for the construction of the site. All other components are integrated by the app.module file. All other components get included hierarchically in the HTML files. The app.component provides the general structure of the whole website (Header, Footer, content-structure). The content is divided into two bars (also two components). The smaller left bar is responsible for all adjustable options / configuration of the chain (selection-bar). The bigger right bar is responsible for displaying actual data. (data-visualization-bar)
 
 ## Configuration-Bar (selection-bar)
+
+
 
 ### Parameter-setter
 
@@ -137,11 +139,20 @@ The main database
 
 ## Visualization-Bar (data-visualization-bar)
 
+The data-visualization-bar is responsible for fetching, distributing and displaying actual data. It provides two main parts: The parameter visualization and the metric visualization. It is also responsible for calculating the metrics for the given parameters (metric-calculation-helper). The first part is composed by 3 elements. A time span selection, the line chart to display data and a toggle group to select the parameter that should be displayed on the line chart. 
+The second part is an amount of bar charts that receive the metric that should be displayed. 
+
 ### Charts
+
+To render the data we use Plotly.js. 
 
 #### Plotly-linechart
 
+The line chart receives data with corresponding timestamps. To keep the chart up to date it has a redraw() function that can be called by the parent component. It also redraws if the input data changes. If the component has to redraw, it purges the existing element and plots a new plot. The line chart has fixed ranges for the x-axis to display the data according to the given time span and not adjusted. Other options such as zooming or scrolling are disabled because they caused bugs.
+
 #### Plotly-barchart
+
+The bar chart receives data sets of labels and chain names. It maps them together to display them correctly. It also can be redrawn by the parent component. The redraw behavior is analog to the line chart.
 
 # Styling
 
