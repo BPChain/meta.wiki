@@ -111,7 +111,13 @@ logout(): Observable<string>
 
 # Components
 
-App component
+The frontend is splitted into separate components. All components compose out of following files:
+- HTML-file (responsible for the structure of the component)
+- .ts-file (responsible for the logic of the component)
+- .ts.spec-file (responsible for testing the component)
+- .scss-file (responsible for styling the component)
+
+The main database 
 
 ## Configuration-Bar (selection-bar)
 
