@@ -148,11 +148,15 @@ Number of nodes describes the minimal amount of nodes that have to exist for thi
 
 ### Chain-data-source-selector
 
+The chain data source selector is responsible for the user selection of the chains. It displays all currently provided chains (Provided does not have to be active. It displays all possible chains that are provided by the targets). It stores the state in the chain-selection service to make it accessible for the display components. (data-visualization-bar)
+
 ### Chain-recorder
 
 ### Chain-recorder-display
 
 ### File-reader
+
+The file reader is responsible for the scenario upload. You can set a name, a description and upload a .xes scylla logfile. To upload the scylla file you can drag and drop it into the provided dropzone. To upload the scenario just click upload.
 
 ## Visualization-Bar (data-visualization-bar)
 
