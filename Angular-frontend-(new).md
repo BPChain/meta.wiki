@@ -10,25 +10,25 @@
 
 ![overview](https://github.com/BPChain/meta/blob/master/pictures/frontend/Overview.png)
 
-Our main concept was design the new frontend as a one page website. We created two bars, one to set the chain parameters and other settings and one to display the data, so you do not have to switch between the configuration and the analytical part and can observe the changes immediately. To avoid having too many input fields and indicators, we hide of the frontend that are not relevant for the current user experience. 
+Our main concept was to design the new frontend as a one page website. We created two bars, one to set the chain parameters and other settings and one to display the data, so you do not have to switch between the configuration and the analytical part and can observe the changes immediately. To avoid having too many input fields and indicators, we hide those that are not relevant for the current user experience. 
 
 ## API-Server communication
 
-The whole API-server communication is encapsulated in different services. (src/app/services/) They are semantically divided into following parts:
+The whole API-server communication is encapsulated in different services. (`src/app/services/`) They are semantically divided into following parts:
 
-- user-authentication (handles user login / logout and current state operations)
-- data-retriever (accesses the live chain data from the API server)
-- parameter-configurator (sends chain parameter changes and receives current chain state)
-- recording-handler (starts / stops recordings and receives recording data for the visualization)
-- scenario-configurator (creates new scenarios via upload or manual configuration and receives all stored scenarios)
+- `user-authentication` (handles user login / logout and current state operations)
+- `data-retriever` (accesses the live chain data from the API server)
+- `parameter-configurator` (sends chain parameter changes and receives current chain state)
+- `recording-handler` (starts / stops recordings and receives recording data for the visualization)
+- `scenario-configurator` (creates new scenarios via upload or manual configuration and receives all stored scenarios)
 
-The whole communication takes place via the HTTP protocol. Every method returns an observable object for the component. The component has to handle errors by itself. This leads to more accurate error messages for the user. The response of request are visualized as snack bars at the bottom of the screen. 
+The whole communication takes place via the `HTTP` protocol. Every method returns an observable object for the component. The component has to handle errors by itself. This leads to more accurate error messages for the user. The responses of requests are visualized as snack bars at the bottom of the screen. 
 
-The only exception is the chain-selector service. This service stores the state of the current selected chains. Services can be injected into other components to have a consistent state between both components. This is important for the communication between the data-visualization-bar component and the chain-data-source-selector component to update the charts according to the current selection.
+The only exception is the `chain-selector` service. This service stores the state of the current selected chains. Services can be injected into other components to have a consistent state between both components. This is important for the communication between the `data-visualization-bar` component and the `chain-data-source-selector` component to update the charts according to the current selection.
 
 ## User state
 
-The user state defines the configuration options a user has to manipulate the current state of the backend. There are two states: authenticated and not authenticated. The different interfaces are not implemented by redirection. The user stays on the same site but the state changes controls the rendering of some components. 
+The user state defines the configuration options a user has to manipulate the current state of the backend. There are two states: _authenticated_ and _not authenticated_. The different interfaces are not implemented by redirection. The user stays on the same site but the state changes controls the rendering of some components. 
 
 ### not authenticated
 
@@ -43,13 +43,13 @@ An authenticated user has more options. The user has complete access to:
 
 ## Data visualization
 
-The data is visualized by charts in the data-visualization-bar component. The displayed data depends on the current chain selection for live data or the chain selection of a recording. The time span of the live recording can be changed via the selection above the line chart (parameter display). It updates its data every 15 seconds or when a state change is performed. (new chain selection or new display time selection).
+The data is visualized by charts in the `data-visualization-bar` component. The displayed data depends on the current chain selection for live data or the chain selection of a recording. The time span of the live recording can be changed via the selection above the line chart (parameter display). It updates its data every 15 seconds or when a state change is performed. (new chain selection or new display time selection).
 
 ### Parameters
 
 ![parameters](https://github.com/BPChain/meta/blob/master/pictures/frontend/Parameters.png)
 
-The parameters can be accessed from the API-Server. They describe the live state of the blockchain. We choose a line chart to give an overview over the behavior of the chain for the last minutes / hours. To correctly display the data we integrated the time series bar from Plotly.js. To simplify the comparison of multiple chains, we display all selected chains in the same chart. Because you can only compare the values of same parameters with each other, we added a parameter selection menu below the chart. The chart data adapts to the selected parameter immediately. Selectable parameters are:
+The parameters can be accessed from the API-Server. They describe the live state of the blockchain. We choose a line chart to give an overview over the behavior of the chain for the last minutes / hours. To correctly display the data we integrated the time series bar from `Plotly.js`. To simplify the comparison of multiple chains, we display all selected chains in the same chart. Because you can only compare the values of same parameters with each other, we added a parameter selection menu below the chart. The chart data adapts to the selected parameter immediately. Selectable parameters are:
 - Number of hosts
 - Number of miners
 - Hashrate
@@ -62,7 +62,7 @@ The parameters can be accessed from the API-Server. They describe the live state
 
 ![metrics](https://github.com/BPChain/meta/blob/master/pictures/frontend/Metrics.png)
 
-The metrics are displayed below the parameter chart. They are being calculated using the parameters (of the current live time selection or replay) from the API-Server. All calculation methods are performed by the MetricCalculatorHelper. (src/app/data-visualization-bar/metric-calculation-helper).
+The metrics are displayed below the parameter chart. They are being calculated using the parameters (of the current live time selection or replay) from the API-Server. All calculation methods are performed by the `MetricCalculatorHelper`. (src/app/data-visualization-bar/metric-calculation-helper).
 
 #### Mining Time
 
@@ -88,7 +88,7 @@ The metrics are displayed below the parameter chart. They are being calculated u
 
 ![configuration](https://github.com/BPChain/meta/blob/master/pictures/frontend/Configurator.png)
 
-All chains can be configured individually on each target. The customization menu adapts to the possible customization options provided by the API-server. To provide the current state of the chains and the targets, the Configurator polls the status information from the API-Server. New configuration options appear if all other necessary options are selected. (e.g.: Chain / Scenario Configuration)
+All chains can be configured individually on each target system. The customization menu adapts to the possible customization options provided by the API-server. To provide the current state of the chains and the targets, the Configurator polls the status information from the API-Server. New configuration options appear if all other necessary options are selected. (e.g.: Chain / Scenario Configuration)
 Additionally to the chain configuration you can select the scenario that you want to start on the selected chain. 
 
 ## Scenario configuration
@@ -97,13 +97,13 @@ Additionally to the chain configuration you can select the scenario that you wan
 
 ![scenario-creation](https://github.com/BPChain/meta/blob/master/pictures/frontend/Scenario-creation.png)
 
-If you want to create your own scenario, you can upload a scylla log file or select the Create field in the scenario selection (Configurator). Now you can create a generic scenario with a minimum number of chain nodes, a transaction interval and a payload size. The transaction interval and the payload size are bordered by the slider to avoid a denial of service. When you create a new scenario the selection will update itself and provide the new scenario. 
+If you want to create your own scenario, you can upload a Scylla log file or select the Create field in the scenario selection (Configurator). Now you can create a generic scenario with a minimum number of chain nodes, a transaction interval and a payload size. The transaction interval and the payload size are bordered by the slider to avoid a denial of service. When you create a new scenario the selection will update itself and provide the new scenario. 
 
 ### Upload a scenario
 
 ![scenario-upload](https://github.com/BPChain/meta/blob/master/pictures/frontend/Upload.png)
 
-To upload a scenario you simply create a scenario log with scylla (.xes-file). Drag it into the upload box and add a name and a description to upload it. 
+To upload a scenario you simply create a scenario log with Scylla (.xes-file). Drag it into the upload box and add a name and a description to upload it. 
 
 ## Recordings
 
