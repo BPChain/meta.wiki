@@ -1,4 +1,8 @@
 # API-Server
+`./initDatabase.sh`
+`cd database
+./createDbUsers.sh`
+`initServer.sh`
 
 # Angular Frontend
 
