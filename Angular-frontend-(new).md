@@ -62,7 +62,7 @@ The parameters can be accessed from the API-Server. They describe the live state
 
 ![metrics](https://github.com/BPChain/meta/blob/master/pictures/frontend/Metrics.png)
 
-The metrics are displayed below the parameter chart. They are being calculated using the parameters (of the current live time selection or replay) from the API-Server. All calculation methods are performed by the `MetricCalculatorHelper`. If you hover over the metrics, a description with further details appears. (src/app/data-visualization-bar/metric-calculation-helper).
+The metrics are displayed below the parameter chart. They are being calculated using the parameters (of the current live time selection or replay) from the API-Server. All calculation methods are performed by the `MetricCalculatorHelper`. A description with further details appears, if you hover over the metrics. (src/app/data-visualization-bar/metric-calculation-helper).
 
 #### Mining Time
 
