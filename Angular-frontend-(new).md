@@ -2,6 +2,8 @@
 
 ## Tech stack
 
+- Docker
+- Nginx
 - Angular 5
 - Angular Material
 - Plotly.js
