@@ -1,6 +1,6 @@
 # API-Server
 
-Clone repository
+Clone repository:
 
 ```sh
 git clone git@github.com:BPChain/api-server.git
@@ -26,18 +26,20 @@ FRONTEND_ADMIN=superAdmin
 FRONTEND_ADMIN_PASSWORD=yourPassword
 ```
 
-Initialize database
+Start database:
 
 ```sh
 ./initDatabase.sh
 ```
 
-Create database users
+Create database users:
 
 ```sh
-cd database
+cd database/
 ./createDbUsers.sh
 ```
+
+Start Server:
 
 ```sh
 cd ..
