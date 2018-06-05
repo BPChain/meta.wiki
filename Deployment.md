@@ -7,7 +7,7 @@ git clone git@github.com:BPChain/api-server.git
 cd api-server
 ```
 
-Create `.env` file with your credentials like this:
+Create `database/.env` file with your credentials like this:
 
 ```txt
 #MongoDB Default Setup
