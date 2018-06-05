@@ -54,3 +54,22 @@ docker-compose up --build
 ```
 
 # Blockchain Network
+
+Clone Controller
+
+```sh
+git clone https://github.com/BPChain/private-chain-controller.git
+cd private-chain-controller
+```
+
+Build with:
+
+```sh
+./build.sh
+```
+
+Run with:
+
+```sh
+./runall.sh
+```
