@@ -162,7 +162,7 @@ The chain data source selector is responsible for the user selection of the chai
 
 ### Chain-recorder
 
-The chain recorder is responsible for recording the current execution. Because the recording is a global event upon initialisation has to been checked if a recording is already running. If so, it's name and how long it is already running for is fetched and displayed. 
+The chain recorder is responsible for recording the current execution. Because the recording is a global event upon initialization has to been checked if a recording is already running. If so, it's name and how long it is already running for is fetched and displayed. 
 Upon starting a recording, the global recording state is set to true, the timer is started and the recording handler service is given the recording name to start the recording. Because of the recordings global state, it's periodically checked Upon stopping, the recording set is set to false, the timer is reset and the recording handler service is told to stop the recording.
  
 ### Chain-recorder-display
