@@ -47,6 +47,8 @@ An authenticated user has more options. The user has complete access to:
 
 The data is visualized by charts in the `data-visualization-bar` component. The displayed data depends on the current chain selection for live data or the chain selection of a recording. The time span of the live recording can be changed via the selection above the line chart (parameter display). It updates its data every 15 seconds or when a state change is performed. (new chain selection or new display time selection).
 
+![chain selection](https://github.com/BPChain/meta/blob/master/pictures/frontend/chain-selection.png)
+
 ### Parameters
 
 ![parameters](https://github.com/BPChain/meta/blob/master/pictures/frontend/Parameters.png)
