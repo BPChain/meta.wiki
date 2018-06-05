@@ -15,7 +15,7 @@ Directory: /src/app/services/
 
 ## Chain-selector
 
-The Chain-selector service is responsible for providing the current chain selection by the user to other components. It also defines the ChainItem and ChainSelection interfaces. This is necessary to provide a consistent state between the chain-data-source-selector and the data-visualization-bar component. 
+The Chain-selector service is responsible for providing the current chain selection by the user to other components. It also defines the ChainItem and ChainSelection interfaces. This is necessary to provide a consistent state between the chain-data-source-selector and the data-visualization-bar component. The selection of public chains is possible but disabled. Currently we do not support public chains because the comparison of public and private chains would not be meaningful. 
 
 ### Interfaces
 
@@ -41,7 +41,7 @@ setSelectedChains(selectedChains: ChainSelection): void
 
 ## Data-retriever
 
-The data-retriever is responsible to fetch chain data from the API-server. It takes a target (protected Chains), a chain and a time span to fetch the correct data. If you have to get data from multiple chains (ChainSelection), the service joins them to one result in the getChainData() function. You can also load replay data with the data-retriever. This service also provides an interface for the chain data (ChainData).
+The data-retriever is responsible to fetch chain data from the API-server. It takes a target (protected Chains), a chain and a time span to fetch the correct data. If you have to get data from multiple chains (ChainSelection), the service joins them to one result in the getChainData() function. You can also load replay data with the data-retriever. This service also provides an interface for the chain data (ChainData). The fetching public chain data is possible but unused. Currently we do not support public chains because the comparison of public and private chains would not be meaningful.
 
 ### Interfaces
 
