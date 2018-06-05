@@ -1,3 +1,13 @@
+# Tech stack
+
+- Docker
+- Nginx
+- Angular 5
+- Angular Material
+- Plotly.js
+
+The frontend is based on a docker architecture to simplify the deployment as much as possible. To serve the website build by Angular 5 in combination with Angular Material and Plotly.js for styling and data visualization, we use a Nginx-webserver.
+
 # Services
 
 Services are responsible for the API-Server communication and state synchronization.
