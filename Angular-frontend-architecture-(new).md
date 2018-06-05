@@ -6,7 +6,7 @@
 - Angular Material
 - Plotly.js
 
-The frontend is based on a docker architecture to simplify the deployment as much as possible. To serve the website build by Angular 5 in combination with Angular Material and Plotly.js for styling and data visualization, we use a Nginx-webserver.
+The frontend is based on a docker architecture to simplify the deployment as much as possible. To serve the website built by Angular 5 in combination with Angular Material and Plotly.js for styling and data visualization, we use a Nginx-webserver.
 
 # Services
 
