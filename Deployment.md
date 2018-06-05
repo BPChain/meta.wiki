@@ -1,5 +1,32 @@
 # API-Server
 
+Clone repository
+
+```sh
+git clone git@github.com:BPChain/api-server.git
+cd api-server
+```
+
+Create `.env` file with your credentials like this:
+
+```txt
+#MongoDB Default Setup
+MONGO_INITDB_ROOT_USERNAME=root
+MONGO_INITDB_ROOT_PASSWORD=yourPassword
+
+#MongoDB Create Admin
+MONGO_ADD_USERADMIN_USERNAME=admin
+MONGO_ADD_USERADMIN_PASSWORD=yourPassword
+
+#MongoDB Create chainboarddb User
+MONGO_ADD_CHAINBOARDDBUSER_USERNAME=chainboarddbuser
+MONGO_ADD_CHAINBOARDDBUSER_PASSWORD=yourPassword
+
+FRONTEND_ADMIN=superAdmin
+FRONTEND_ADMIN_PASSWORD=yourPassword
+```
+
+
 `./initDatabase.sh`
 
 ```
