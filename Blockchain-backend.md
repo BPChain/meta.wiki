@@ -22,7 +22,7 @@ The Multichain setup consists only of two different images: master and slaves. T
 
 The blockchain nodes (eth_node, xain_node, multichain_slave) retrieve the following data and send it to our API server:
 
-**Hashrate, Blocktime, Block-difficulty, Transaction/Block**
+**Hashrate, Blocktime, Block-difficulty, Transaction/Block, isMining, HostID**
 
 As we send the same data for each blockchain, we generalized the implementation and created the [`blockchain_statistics_readout`](https://github.com/BPChain/blockchain_statistics_readout) package. It makes adding a new blockchain easy, because the only change necessary is to rewrite the data_collection Python script and create an adapter class for the specific blockchain.
 
