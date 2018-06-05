@@ -49,6 +49,7 @@ initServer.sh
 # Angular Frontend
 
 ```shellscript
+git@github.com:BPChain/angular-frontend.git
 docker-compose up --build
 ```
 
