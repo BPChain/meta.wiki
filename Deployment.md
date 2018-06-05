@@ -71,5 +71,5 @@ Build with:
 Run with:
 
 ```sh
-./runall.sh
+./runAll.sh
 ```
