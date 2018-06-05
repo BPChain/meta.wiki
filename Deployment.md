@@ -26,15 +26,20 @@ FRONTEND_ADMIN=superAdmin
 FRONTEND_ADMIN_PASSWORD=yourPassword
 ```
 
+Initialize database
 
-`./initDatabase.sh`
-
+```sh
+./initDatabase.sh
 ```
+
+Create database users
+
+```sh
 cd database
 ./createDbUsers.sh
 ```
 
-```
+```sh
 cd ..
 initServer.sh
 ```
