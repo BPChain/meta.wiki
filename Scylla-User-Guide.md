@@ -14,4 +14,4 @@ For each writing activity to a data object one has to specify what is written to
 </bsim:dataObject>
 ```
 
-The distributions of what is written in the payload field can and should be adjusted, please note, that payload sizes bigger than 500 bytes can not be handled by the backend. Our benchmarking systems works as long as each initialised data object has a **payload** field. The payload should be defined in **bytes**.
+The distributions of what is written in the payload field can and should be adjusted, please note, that payload sizes bigger than 200 bytes can not be handled by the backend. Our benchmarking systems works as long as each initialised data object has a **payload** field. The payload should be defined in **bytes**.
