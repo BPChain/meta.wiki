@@ -50,8 +50,13 @@ initServer.sh
 
 ```shellscript
 git@github.com:BPChain/angular-frontend.git
-docker-compose up --build
+cd angular-frontend
+./initFrontend
 ```
+
+Login credentials: 
+- username: FRONTEND_ADMIN
+- password: FRONTEND_ADMIN_PASSWORD
 
 # Blockchain Network
 
