@@ -85,17 +85,16 @@ api-server
 | Name    | Type      | Description                          |
 |---------|-----------|--------------------------------------|
 | chainName			| String			|  <p>Name of the chain to store data for</p>							|
-| data			| Object			|  <p>JSON object containing the chain data</p>							|
-| data.hostId			| String			|  <p>Host Id of the node</p>							|
-| data.chainName			| String			|  <p>Name of the running chain</p>							|
-| data.target			| String			|  <p>Target system the node is running on</p>							|
-| data.isMining			| Boolean			|  <p>Whether the node is mining or not</p>							|
-| data.hashrate			| Number			|  <p>Hashrate of the node</p>							|
-| data.avgBlocktime			| Number			|  <p>Average blocktime the node observed</p>							|
-| data.blockSize			| Number			|  <p>Blocksize of the last blocks</p>							|
-| data.avgDifficulty			| Number			|  <p>Average difficulty of the last blocks</p>							|
-| data.avgTransactions			| Number			|  <p>Average transactions</p>							|
-| data.cpuUsage			| Number			|  <p>CPU usage in percent</p>							|
+| hostId			| String			|  <p>Host Id of the node</p>							|
+| chainName			| String			|  <p>Name of the running chain</p>							|
+| target			| String			|  <p>Target system the node is running on</p>							|
+| isMining			| Boolean			|  <p>Whether the node is mining or not</p>							|
+| hashrate			| Number			|  <p>Hashrate of the node</p>							|
+| avgBlocktime			| Number			|  <p>Average blocktime the node observed</p>							|
+| blockSize			| Number			|  <p>Blocksize of the last blocks</p>							|
+| avgDifficulty			| Number			|  <p>Average difficulty of the last blocks</p>							|
+| avgTransactions			| Number			|  <p>Average transactions</p>							|
+| cpuUsage			| Number			|  <p>CPU usage in percent</p>							|
 
 # Logs
 
